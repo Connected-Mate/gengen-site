@@ -1,7 +1,7 @@
 {
   "name": "gengen",
   "displayName": "GenGen.dev",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Read your verified GenGen.dev score and check a contractor's verified profile, from Claude Code. Evaluation by verifiable proofs, deterministic score, no questionnaire.",
   "author": {
     "name": "Connected Mate",

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// gengen-scan 0.1.0 — GenGen.dev local scanner, single-file bundle of packages/local-scanner.
+// gengen-scan 0.1.0 — GenGenAI.org local scanner, single-file bundle of packages/local-scanner.
 // Read-only, allow-listed files only, emits pseudonymized counters. Run: node gengen-scan.mjs --help
 import fs from "node:fs";
 import path from "node:path";
@@ -35,7 +35,7 @@ function formatReportTerminal(report) {
 	const { summary, prototypeScore, sources, integrityCheck } = report;
 	const lines = [];
 	lines.push("╔══════════════════════════════════════════════════════════════════════╗");
-	lines.push("║   GenGen.dev — Scanner local anti-bullshit (100 % lecture seule)     ║");
+	lines.push("║   GenGenAI.org — Scanner local anti-bullshit (100 % lecture seule)     ║");
 	lines.push("╚══════════════════════════════════════════════════════════════════════╝");
 	lines.push("");
 	lines.push(`Sources détectées : ${summary.sourcesDetected.length > 0 ? summary.sourcesDetected.join(", ") : "aucune"}  |  Durée du scan : ${fmtInt(report.durationMs)} ms`);
@@ -85,7 +85,7 @@ function formatReportTerminal(report) {
 	for (const check of integrityCheck.checks) lines.push(`  [${statusIcons[check.status]}] ${check.id.padEnd(24, " ")} ${check.detail}`);
 	lines.push(`  Note : ${integrityCheck.note}`);
 	lines.push("");
-	lines.push(`── Score prototype GenGen : ${prototypeScore.totalScore.toFixed(1)} / ${prototypeScore.maxScore}  [${prototypeScore.level}] ─────────────────`);
+	lines.push(`── Score prototype GenGenAI : ${prototypeScore.totalScore.toFixed(1)} / ${prototypeScore.maxScore}  [${prototypeScore.level}] ─────────────────`);
 	for (const axis of prototypeScore.axes) {
 		const labelPadded = axis.label.padEnd(28, " ");
 		lines.push(`  ${labelPadded} ${progressBar(axis.score, axis.maxScore)}  ${axis.score.toFixed(1).padStart(4, " ")}/${axis.maxScore}`);
@@ -2557,7 +2557,7 @@ function computePrototypeScore(codex, claude, summary) {
 		totalScore,
 		maxScore: 100,
 		level,
-		disclaimer: "Score prototype indicatif calculé uniquement sur des métadonnées locales agrégées (non certificatif sans épreuve pratique supervisée GenGen).",
+		disclaimer: "Score prototype indicatif calculé uniquement sur des métadonnées locales agrégées (non certificatif sans épreuve pratique supervisée GenGenAI).",
 		axes: [
 			volumeAxis,
 			toolsAxis,

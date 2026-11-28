@@ -1,6 +1,6 @@
 // @ts-check
 /**
- * GenGen.dev — OAuth consent page of the MCP connector (self-contained, no build step).
+ * GenGenAI.org — OAuth consent page of the MCP connector (self-contained, no build step).
  *
  *   <site>/oauth/?request=<id>&lang=fr|en   consent for one authorization request
  *   <site>/oauth/?lang=fr|en                "Applications connectées" (list + revoke)
@@ -36,7 +36,7 @@ const STRINGS = {
     themeSystem: "Thème : automatique",
     themeLight: "Thème : clair",
     themeDark: "Thème : sombre",
-    home: "GenGen.dev, accueil",
+    home: "GenGenAI.org, accueil",
     titleConsent: "Autoriser une application",
     titleGrants: "Applications connectées",
     demoBanner: "Mode démo",
@@ -47,23 +47,23 @@ const STRINGS = {
     eyebrow: "Connecteur MCP",
     signedOutTitle: "Une application veut se connecter à votre compte",
     signedOutText:
-      "Un assistant d'IA (par exemple Claude, ChatGPT ou Cursor) demande à accéder à votre compte GenGen.dev. Connectez-vous avec GitHub ou Google pour voir de quelle application il s'agit et choisir d'autoriser ou non.",
+      "Un assistant d'IA (par exemple Claude, ChatGPT ou Cursor) demande à accéder à votre compte GenGenAI.org. Connectez-vous avec GitHub ou Google pour voir de quelle application il s'agit et choisir d'autoriser ou non.",
     signedOutNote: "Rien n'est autorisé tant que vous n'avez pas cliqué sur « Autoriser ».",
-    grantsSignedOutText: "Connectez-vous avec GitHub ou Google pour voir les assistants d'IA qui ont accès à votre compte GenGen.dev et retirer un accès.",
+    grantsSignedOutText: "Connectez-vous avec GitHub ou Google pour voir les assistants d'IA qui ont accès à votre compte GenGenAI.org et retirer un accès.",
     continueGithub: "Continuer avec GitHub",
     continueGoogle: "Continuer avec Google",
     signInCancelled: "Connexion annulée. Vous pouvez réessayer quand vous voulez.",
     signInFailed: "La connexion n'a pas abouti. Réessayez.",
-    switchNoticeTitle: "Vous êtes déconnecté de GenGen.dev.",
+    switchNoticeTitle: "Vous êtes déconnecté de GenGenAI.org.",
     switchNoticeText: "{provider} vous reconnecte souvent automatiquement au même compte. Pour en choisir un autre :",
     switchStep1: "déconnectez-vous de {host}",
     switchStep2: "revenez sur cet onglet et cliquez sur « Continuer avec {provider} ».",
-    asks: "demande l'accès à votre compte GenGen.dev",
+    asks: "demande l'accès à votre compte GenGenAI.org",
     recognized: "Application reconnue : {label}",
     returnsTo: "Après votre choix, vous reviendrez vers {host}.",
     unverifiedTitle: "Application non vérifiée",
     unverifiedText:
-      "GenGen.dev ne peut pas confirmer qui publie cette application. Votre choix sera envoyé à {host}. N'autorisez que si vous venez de lancer cette connexion vous-même.",
+      "GenGenAI.org ne peut pas confirmer qui publie cette application. Votre choix sera envoyé à {host}. N'autorisez que si vous venez de lancer cette connexion vous-même.",
     impersonationText:
       "Elle se présente comme {label}, mais renvoie vers {host}, qui n'est pas l'adresse officielle de {label}. N'autorisez que si vous venez de lancer cette connexion vous-même.",
     accountLabel: "Compte {provider} connecté",
@@ -82,7 +82,7 @@ const STRINGS = {
     deniedText: "{name} n'a reçu aucun accès. Vous pouvez fermer cet onglet.",
     nothingHappens: "Rien ne se passe ?",
     continueToApp: "Revenir à l'application",
-    grantsLead: "Les assistants d'IA qui peuvent accéder à votre compte GenGen.dev par le connecteur MCP.",
+    grantsLead: "Les assistants d'IA qui peuvent accéder à votre compte GenGenAI.org par le connecteur MCP.",
     grantsCount: "{n} application connectée",
     grantsCountMany: "{n} applications connectées",
     connectedSince: "Connectée le {date}",
@@ -95,7 +95,7 @@ const STRINGS = {
     cancel: "Annuler",
     revoked: "Accès de {name} révoqué.",
     emptyTitle: "Aucune application connectée",
-    emptyText: "Pour connecter Claude, ChatGPT ou Cursor, ajoutez le connecteur GenGen.dev dans votre assistant.",
+    emptyText: "Pour connecter Claude, ChatGPT ou Cursor, ajoutez le connecteur GenGenAI.org dans votre assistant.",
     emptyLink: "Voir comment connecter",
     signOut: "Se déconnecter",
     retry: "Réessayer",
@@ -112,11 +112,11 @@ const STRINGS = {
         title: "Envoyer les preuves collectées par votre agent",
         text: "Votre agent de code envoie des compteurs et des liens publics (dépôts, commits) pour votre évaluation — jamais votre code ni vos données personnelles.",
       },
-      "profile:publish": { title: "Publier votre profil vérifié", text: "Publier votre profil vérifié GenGen.dev, uniquement quand vous le confirmez." },
+      "profile:publish": { title: "Publier votre profil vérifié", text: "Publier votre profil vérifié GenGenAI.org, uniquement quand vous le confirmez." },
     },
     errors: {
-      session_invalid: { title: "Session expirée", text: "Votre session GenGen.dev a expiré. Reconnectez-vous pour continuer." },
-      identity_required: { title: "Connectez-vous avec GitHub ou Google", text: "Le connecteur GenGen.dev fonctionne avec un compte GitHub ou Google. Connectez-vous avec l'un des deux pour continuer." },
+      session_invalid: { title: "Session expirée", text: "Votre session GenGenAI.org a expiré. Reconnectez-vous pour continuer." },
+      identity_required: { title: "Connectez-vous avec GitHub ou Google", text: "Le connecteur GenGenAI.org fonctionne avec un compte GitHub ou Google. Connectez-vous avec l'un des deux pour continuer." },
       request_bound_to_other_user: { title: "Demande ouverte avec un autre compte", text: "Cette demande a été commencée avec un autre compte. Changez de compte ou relancez la connexion depuis votre application." },
       request_not_found: { title: "Demande introuvable", text: "Ce lien d'autorisation n'existe pas ou n'est plus valable. Relancez la connexion depuis votre application." },
       request_expired: { title: "Demande expirée", text: "Une demande d'autorisation est valable 10 minutes. Relancez la connexion depuis votre application." },
@@ -124,7 +124,7 @@ const STRINGS = {
       rate_limited: { title: "Trop de tentatives", text: "Patientez un instant avant de réessayer." },
       grant_not_found: { title: "Accès déjà retiré", text: "Cet accès n'existe plus." },
       offline: { title: "Hors ligne", text: "Vous semblez hors ligne. Vérifiez votre connexion puis réessayez." },
-      network: { title: "Serveur injoignable", text: "Impossible de joindre GenGen.dev. Vérifiez votre connexion puis réessayez." },
+      network: { title: "Serveur injoignable", text: "Impossible de joindre GenGenAI.org. Vérifiez votre connexion puis réessayez." },
       timeout: { title: "Réponse trop lente", text: "Le serveur met trop de temps à répondre. Réessayez." },
       server: { title: "Service indisponible", text: "Le service est momentanément indisponible. Réessayez dans quelques instants." },
       invalid_response: { title: "Réponse inattendue", text: "La réponse du serveur est inattendue. Réessayez." },
@@ -140,7 +140,7 @@ const STRINGS = {
     themeSystem: "Theme: automatic",
     themeLight: "Theme: light",
     themeDark: "Theme: dark",
-    home: "GenGen.dev, home",
+    home: "GenGenAI.org, home",
     titleConsent: "Authorise an app",
     titleGrants: "Connected apps",
     demoBanner: "Demo mode",
@@ -151,23 +151,23 @@ const STRINGS = {
     eyebrow: "MCP connector",
     signedOutTitle: "An app wants to connect to your account",
     signedOutText:
-      "An AI assistant (for example Claude, ChatGPT or Cursor) is asking to access your GenGen.dev account. Sign in with GitHub or Google to see which app it is and choose whether to allow it.",
+      "An AI assistant (for example Claude, ChatGPT or Cursor) is asking to access your GenGenAI.org account. Sign in with GitHub or Google to see which app it is and choose whether to allow it.",
     signedOutNote: "Nothing is allowed until you click “Allow”.",
-    grantsSignedOutText: "Sign in with GitHub or Google to see which AI assistants can access your GenGen.dev account and remove access.",
+    grantsSignedOutText: "Sign in with GitHub or Google to see which AI assistants can access your GenGenAI.org account and remove access.",
     continueGithub: "Continue with GitHub",
     continueGoogle: "Continue with Google",
     signInCancelled: "Sign-in cancelled. You can try again any time.",
     signInFailed: "Sign-in did not complete. Please retry.",
-    switchNoticeTitle: "You are signed out of GenGen.dev.",
+    switchNoticeTitle: "You are signed out of GenGenAI.org.",
     switchNoticeText: "{provider} often signs you back in to the same account automatically. To choose another one:",
     switchStep1: "sign out of {host}",
     switchStep2: "come back to this tab and click “Continue with {provider}”.",
-    asks: "is asking to access your GenGen.dev account",
+    asks: "is asking to access your GenGenAI.org account",
     recognized: "Recognised app: {label}",
     returnsTo: "After you choose, you will return to {host}.",
     unverifiedTitle: "Unverified app",
     unverifiedText:
-      "GenGen.dev cannot confirm who publishes this app. Your choice will be sent to {host}. Only allow it if you just started this connection yourself.",
+      "GenGenAI.org cannot confirm who publishes this app. Your choice will be sent to {host}. Only allow it if you just started this connection yourself.",
     impersonationText:
       "It presents itself as {label}, but returns to {host}, which is not {label}'s official address. Only allow it if you just started this connection yourself.",
     accountLabel: "Connected {provider} account",
@@ -186,7 +186,7 @@ const STRINGS = {
     deniedText: "{name} received no access. You can close this tab.",
     nothingHappens: "Nothing happening?",
     continueToApp: "Return to the app",
-    grantsLead: "AI assistants that can access your GenGen.dev account through the MCP connector.",
+    grantsLead: "AI assistants that can access your GenGenAI.org account through the MCP connector.",
     grantsCount: "{n} connected app",
     grantsCountMany: "{n} connected apps",
     connectedSince: "Connected on {date}",
@@ -199,7 +199,7 @@ const STRINGS = {
     cancel: "Cancel",
     revoked: "Access for {name} revoked.",
     emptyTitle: "No connected apps",
-    emptyText: "To connect Claude, ChatGPT or Cursor, add the GenGen.dev connector in your assistant.",
+    emptyText: "To connect Claude, ChatGPT or Cursor, add the GenGenAI.org connector in your assistant.",
     emptyLink: "See how to connect",
     signOut: "Sign out",
     retry: "Retry",
@@ -216,11 +216,11 @@ const STRINGS = {
         title: "Submit evidence collected by your agent",
         text: "Your coding agent sends counts and public links (repo URLs, commit SHAs) for your evaluation — never your code or personal data.",
       },
-      "profile:publish": { title: "Publish your verified profile", text: "Publish your GenGen.dev verified profile, only when you confirm it." },
+      "profile:publish": { title: "Publish your verified profile", text: "Publish your GenGenAI.org verified profile, only when you confirm it." },
     },
     errors: {
-      session_invalid: { title: "Session expired", text: "Your GenGen.dev session has expired. Sign in again to continue." },
-      identity_required: { title: "Sign in with GitHub or Google", text: "The GenGen.dev connector works with a GitHub or Google account. Sign in with one of them to continue." },
+      session_invalid: { title: "Session expired", text: "Your GenGenAI.org session has expired. Sign in again to continue." },
+      identity_required: { title: "Sign in with GitHub or Google", text: "The GenGenAI.org connector works with a GitHub or Google account. Sign in with one of them to continue." },
       request_bound_to_other_user: { title: "Request opened with another account", text: "This request was started with another account. Switch account or start the connection again from your app." },
       request_not_found: { title: "Request not found", text: "This authorisation link does not exist or is no longer valid. Start the connection again from your app." },
       request_expired: { title: "Request expired", text: "An authorisation request is valid for 10 minutes. Start the connection again from your app." },
@@ -228,7 +228,7 @@ const STRINGS = {
       rate_limited: { title: "Too many attempts", text: "Please wait a moment before trying again." },
       grant_not_found: { title: "Access already removed", text: "This access no longer exists." },
       offline: { title: "Offline", text: "You seem to be offline. Check your connection and retry." },
-      network: { title: "Server unreachable", text: "Could not reach GenGen.dev. Check your connection and retry." },
+      network: { title: "Server unreachable", text: "Could not reach GenGenAI.org. Check your connection and retry." },
       timeout: { title: "Slow response", text: "The server is taking too long to respond. Please retry." },
       server: { title: "Service unavailable", text: "The service is temporarily unavailable. Try again in a moment." },
       invalid_response: { title: "Unexpected response", text: "The server sent an unexpected response. Please retry." },
@@ -593,7 +593,7 @@ class ConsentApp {
   applyChrome() {
     const { doc, s } = this;
     doc.documentElement.lang = this.locale;
-    doc.title = `${this.mode === "consent" ? s.titleConsent : s.titleGrants} · GenGen.dev`;
+    doc.title = `${this.mode === "consent" ? s.titleConsent : s.titleGrants} · GenGenAI.org`;
     const skip = doc.querySelector(".skip-link");
     if (skip) skip.textContent = s.skip;
     const home = doc.querySelector("[data-gg-home]");
