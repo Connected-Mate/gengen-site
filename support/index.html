@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Support · GenGenAI.org</title>
-    <meta name="description" content="A question, a problem, a request about your data.">
+    <meta name="description" content="Answers about sign-in, payment, your public profile, your data and the AI connector, and how to reach the GenGenAI.org team.">
     <meta name="color-scheme" content="light dark">
     <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbfbfa">
     <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121212">
@@ -18,13 +18,17 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="GenGenAI.org">
     <meta property="og:title" content="Support · GenGenAI.org">
-    <meta property="og:description" content="A question, a problem, a request about your data.">
+    <meta property="og:description" content="Answers about sign-in, payment, your public profile, your data and the AI connector, and how to reach the GenGenAI.org team.">
     <meta property="og:locale" content="en_GB">
     <meta property="og:url" content="https://www.gengenai.org/support/">
     <meta name="twitter:card" content="summary">
-    <script type="module" crossorigin src="/assets/main-C5AsnWiu.js"></script>
-    <script type="module" crossorigin src="/assets/support-BlqlHJvB.js"></script>
+    <script type="module" crossorigin src="/assets/main-C17rsLIH.js"></script>
+    <script type="module" crossorigin src="/assets/score-ring-Diy-chC9.js"></script>
+    <script type="module" crossorigin src="/assets/ui-DF9-rvSa.js"></script>
+    <script type="module" crossorigin src="/assets/legal-doc-DzUlnBry.js"></script>
+    <script type="module" crossorigin src="/assets/support-Jy6EdLSd.js"></script>
     <link rel="stylesheet" crossorigin href="/assets/main-DCMx3Rbr.css">
+    <link rel="stylesheet" crossorigin href="/assets/support-CUzEyOOZ.css">
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -71,17 +75,201 @@
     <button class="promo__close" type="button" aria-label="Close the offer" data-gg-promo-close><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3.5 3.5l9 9m0-9l-9 9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" fill="none"/></svg></button>
   </div>
 </div>
-    <main id="main" class="page" tabindex="-1">
-      <section class="page-hero container">
-        <p class="eyebrow">GenGenAI.org</p>
-        <h1 class="page-hero__title">Support</h1>
-        <p class="lead page-hero__lead">A question, a problem, a request about your data.</p>
-      </section>
-      <div class="container page-body" data-gg-root>
-        <div class="state state--soon">
-          <p class="state__title">Coming soon</p>
-          <p class="state__text">The page is ready. The content is on its way.</p>
-        </div>
+    <main id="main" class="page support-page" tabindex="-1">
+      <header class="support-hero container" data-reveal-stagger>
+        <h1 class="support-hero__title">How can we help?</h1>
+        <p class="lead support-hero__lead">Quick fixes, straight answers, and a person when you need one.</p>
+        <form class="support-search" role="search" data-support-search>
+          <label class="visually-hidden" for="support-q">Search the questions</label>
+          <div class="search support-search__field">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg>
+            <input class="input" id="support-q" type="search" name="q" autocomplete="off" spellcheck="false" placeholder="Search: refund, delete, Claude Code…" aria-controls="support-faq" aria-describedby="support-count">
+            <button class="icon-btn support-search__clear" type="button" aria-label="Clear search" hidden data-support-clear><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+          </div>
+        </form>
+      </header>
+
+      <div class="container support-body" data-gg-root>
+        <p class="support-demo" hidden data-support-demo>Demo mode: sample data only. The fixes below still describe the real service.</p>
+
+        <section class="support-section" aria-labelledby="support-fixes-title">
+          <div class="support-section__head">
+            <h2 class="support-section__title" id="support-fixes-title">Common fixes</h2>
+          </div>
+          <ul class="fix-grid" data-reveal-stagger>
+          <li class="fix-card">
+            <span class="fix-card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></span>
+            <h3 class="fix-card__title">Can’t sign in</h3>
+            <p class="fix-card__text">Use the same GitHub or Google account as last time. If the window closes without signing you in, allow pop-ups for this site and try again.</p>
+            <a class="btn btn--secondary btn--sm fix-card__action" href="/sign-in/">Go to sign-in<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </li>
+          <li class="fix-card">
+            <span class="fix-card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>
+            <h3 class="fix-card__title">Paid, but not published yet</h3>
+            <p class="fix-card__text">Confirmation from Mollie can take a minute. Reload your account. Still not live after ten minutes? Write to us with the date and amount.</p>
+            <a class="btn btn--secondary btn--sm fix-card__action" href="/account/">Open my account<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </li>
+          <li class="fix-card">
+            <span class="fix-card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5.5c0 4.2 3 7.8 7 9.5 4-1.7 7-5.3 7-9.5V6l-7-3Z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg></span>
+            <h3 class="fix-card__title">Hide my public profile</h3>
+            <p class="fix-card__text">Unpublish it from your account. It leaves the directory at once and you can publish it again later.</p>
+            <a class="btn btn--secondary btn--sm fix-card__action" href="/account/">Manage publication<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </li>
+          <li class="fix-card">
+            <span class="fix-card__icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></span>
+            <h3 class="fix-card__title">Delete my data</h3>
+            <p class="fix-card__text">Free, at any time: hidden at once, erased within 72 hours at most. Export a copy first if you want one.</p>
+            <a class="btn btn--secondary btn--sm fix-card__action" href="/account/">Delete or export<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </li>
+          </ul>
+        </section>
+
+        <section class="support-section" id="support-faq" aria-labelledby="support-faq-title">
+          <div class="support-section__head support-section__head--row">
+            <h2 class="support-section__title" id="support-faq-title">Questions</h2>
+            <p class="support-count" id="support-count" aria-live="polite" data-support-count data-one="1 question" data-many="{n} questions"></p>
+          </div>
+          <div class="chips" role="group" aria-label="Filter by topic" data-support-topics>
+            <button class="chip" type="button" aria-pressed="true" data-topic="">All</button>
+            <button class="chip" type="button" aria-pressed="false" data-topic="signin">Sign-in</button>
+            <button class="chip" type="button" aria-pressed="false" data-topic="payment">Payment</button>
+            <button class="chip" type="button" aria-pressed="false" data-topic="profile">Public profile</button>
+            <button class="chip" type="button" aria-pressed="false" data-topic="data">Your data</button>
+            <button class="chip" type="button" aria-pressed="false" data-topic="score">Score</button>
+            <button class="chip" type="button" aria-pressed="false" data-topic="connector">AI connector</button>
+          </div>
+          <div class="accordion-list faq-list" data-support-faq>
+            <details class="accordion faq-item" id="faq-scanner" data-tags="score data">
+              <summary class="accordion__q"><span class="faq-item__q">How does the evaluation work?</span><svg class="accordion__chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+              <div class="accordion__a faq-item__a"><ol><li>Copy the GenGenAI prompt from the <a href="../connector/">connector page</a>.</li><li>Give it to your coding agent: Claude Code, Codex, Cursor, Gemini CLI or another one.</li><li>Your agent investigates your machine and repositories itself, against GenGenAI’s checklist.</li><li>It reports structured evidence through the GenGenAI connector.</li><li>GenGenAI scores it with fixed rules and you get your verified score. See the <a href="../method/">method</a>.</li></ol></div>
+            </details>
+            <details class="accordion faq-item" id="faq-readonly" data-tags="data signin">
+              <summary class="accordion__q"><span class="faq-item__q">Does GenGenAI see my code?</span><svg class="accordion__chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+              <div class="accordion__a faq-item__a"><p>No. GenGenAI never connects to your repositories. Your own coding agent inspects your machine on your side, following GenGenAI’s checklist, and sends back structured evidence only: which AI tools are set up, counts, dates, markers found. Your code, your files and your conversations stay with you.</p><p>If you sign in with GitHub, the permissions are read-only (<code>read:user</code>, <code>read:org</code>) and only identify you.</p></div>
+            </details>
+            <details class="accordion faq-item" id="faq-signin" data-tags="signin">
+              <summary class="accordion__q"><span class="faq-item__q">How do I sign in?</span><svg class="accordion__chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+              <div class="accordion__a faq-item__a"><p>With GitHub or with Google. We never ask you to create a password. Sign-in only identifies you: the evaluation itself is run by your own coding agent.</p></div>
+            </details>
+            <details class="accordion faq-item" id="faq-price" data-tags="payment">
+              <summary class="accordion__q"><span class="faq-item__q">How much does it cost?</span><svg class="accordion__chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+              <div class="accordion__a faq-item__a"><p>The evaluation is free, and you see your score privately right away. Publishing your verified profile (directory listing, seal, social kit) costs €5.00 including VAT, paid once on the website through Mollie, after you have seen your result. See <a href="../pricing/">pricing</a>.</p><p>Enter the code <code>OPENAIHACK</code> at checkout: publishing is free today.</p></div>
+            </details>
+            <details class="accordion faq-item" id="faq-paid" data-tags="payment">
+              <summary class="accordion__q"><span class="faq-item__q">I paid but my profile is not live</span><svg class="accordion__chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+              <div class="accordion__a faq-item__a"><p>Mollie confirms the payment to our server, which can take a minute. Reload your <a href="../account/">account</a>. A refused or cancelled payment publishes nothing.</p><p>Still nothing after ten minutes? Write to us with the date and the amount, never your card number.</p></div>
+            </details>
+            <details class="accordion faq-item" id="faq-refund" data-tags="payment">
+              <summary class="accordion__q"><span class="faq-item__q">Can I get a refund?</span><svg class="accordion__chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+              <div class="accordion__a faq-item__a"><p>Yes, you have 14 days to withdraw from a paid publication (if it is already live, it is unpublished). A double payment or a mistake on our side is always refunded in full. Refunds go back to the card or account you paid with, through Mollie. Details in the <a href="../terms/#refunds">terms</a>.</p><p>A refund removes your public profile from the directory. There is no refund because you do not like your score: you saw it before paying.</p></div>
+            </details>
+            <details class="accordion faq-item" id="faq-preview" data-tags="profile payment">
+              <summary class="accordion__q"><span class="faq-item__q">Can I see my score before it goes public?</span><svg class="accordion__chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+              <div class="accordion__a faq-item__a"><p>Always. The evaluation is free and your result stays a private preview: no public address, no number, not in the directory. It goes public only if you pay to publish and confirm.</p></div>
+            </details>
+            <details class="accordion faq-item" id="faq-rerun" data-tags="score profile">
+              <summary class="accordion__q"><span class="faq-item__q">Can I run the evaluation again to get a better score?</span><svg class="accordion__chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+              <div class="accordion__a faq-item__a"><p>Results are locked: one new evaluation every 30 days at most, no rerun to erase a bad score. A public profile always shows your latest result and how many evaluations you have done.</p><p>Deleting your account and signing up again does not reset this: see the <a href="../privacy/#anti-fraud">anti-fraud record</a>.</p></div>
+            </details>
+            <details class="accordion faq-item" id="faq-hide" data-tags="profile">
+              <summary class="accordion__q"><span class="faq-item__q">How do I hide or delete my public profile?</span><svg class="accordion__chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+              <div class="accordion__a faq-item__a"><p>From your <a href="../account/">account</a>. Hiding takes it out of the directory at once and keeps it in your account, so you can publish it again. Deleting removes it for good.</p><p>Search engines can take a little while to drop their copy.</p></div>
+            </details>
+            <details class="accordion faq-item" id="faq-delete" data-tags="data">
+              <summary class="accordion__q"><span class="faq-item__q">How do I delete my account and all my data?</span><svg class="accordion__chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+              <div class="accordion__a faq-item__a"><p>In your <a href="../account/">account</a>, choose to delete it and type the confirmation word. Your profile is hidden at once and your data is erased right away; if erasure fails, an automatic job finishes it within 72 hours.</p><p>It is free. We keep only a minimal anti-fraud record for 12 months: an encrypted identifier of your GitHub or Google account, your latest level, any tampering flag and your next allowed evaluation date. It stops a new account from resetting a score. No name, no email, no evidence.</p><p>Payment records are kept separately for accounting, as the law requires, without being linked to your account. Details in the <a href="../privacy/#anti-fraud">privacy policy</a>.</p><p>Also remove the connector from your coding agent, and GenGenAI’s access in your GitHub settings if you signed in with GitHub.</p></div>
+            </details>
+            <details class="accordion faq-item" id="faq-export" data-tags="data">
+              <summary class="accordion__q"><span class="faq-item__q">How do I get a copy of my data?</span><svg class="accordion__chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+              <div class="accordion__a faq-item__a"><p>Use <strong>Export my data</strong> in your <a href="../account/">account</a>. You get a JSON file with your profile, evaluations, payments and connector tokens (their fingerprints, never the tokens).</p></div>
+            </details>
+            <details class="accordion faq-item" id="faq-score" data-tags="score">
+              <summary class="accordion__q"><span class="faq-item__q">How is my score computed?</span><svg class="accordion__chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+              <div class="accordion__a faq-item__a"><p>By fixed rules on our server, the same for everyone. No AI model decides it. The rules and their weights are on the <a href="../method/">method page</a>.</p></div>
+            </details>
+            <details class="accordion faq-item" id="faq-contest" data-tags="score">
+              <summary class="accordion__q"><span class="faq-item__q">My score looks wrong. What can I do?</span><svg class="accordion__chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+              <div class="accordion__a faq-item__a"><ol><li>Write to us at <mark class="tbc">[to be completed: support email]</mark> and explain what seems wrong.</li><li>A person on our team checks the evidence and how the rules were applied.</li><li>You get a reasoned answer. If there was an error, your score and profile are corrected.</li></ol><p>You can hide your profile while we review. A score is never changed on simple request.</p></div>
+            </details>
+            <details class="accordion faq-item" id="faq-tamper" data-tags="score profile">
+              <summary class="accordion__q"><span class="faq-item__q">What happens if someone tries to game the evaluation?</span><svg class="accordion__chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+              <div class="accordion__a faq-item__a"><p>Prompt injection, prompt-engineering the agent to inflate the result, or sending fake evidence is detected by our checks. The moment it is, the profile, if published, is publicly labelled “Tampering attempt detected”, and publishing is blocked for 90 days.</p><p>Think the label is a mistake? Write to us at <mark class="tbc">[to be completed: support email]</mark>: a person reviews it.</p></div>
+            </details>
+            <details class="accordion faq-item" id="faq-stolen" data-tags="profile">
+              <summary class="accordion__q"><span class="faq-item__q">Someone published a profile in my name</span><svg class="accordion__chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+              <div class="accordion__a faq-item__a"><p>Write to us at <mark class="tbc">[to be completed: support email]</mark> with the profile link. We hide it at once while we check.</p></div>
+            </details>
+            <details class="accordion faq-item" id="faq-screenshot" data-tags="profile score">
+              <summary class="accordion__q"><span class="faq-item__q">Why doesn’t a screenshot of a score count?</span><svg class="accordion__chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+              <div class="accordion__a faq-item__a"><p>A screenshot can be edited. Only a live profile on GenGenAI.org, with its official number and verification link, proves a score. Anyone can check one on the <a href="../verify/">verify page</a>.</p></div>
+            </details>
+            <details class="accordion faq-item" id="faq-chatgpt" data-tags="connector">
+              <summary class="accordion__q"><span class="faq-item__tiles" aria-hidden="true"><span class="artifact artifact--provider artifact--sm" data-provider="chatgpt" data-tool="chatgpt" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/chatgpt-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/chatgpt-256.png" width="32" height="32" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="faq-item__q">Add GenGenAI to ChatGPT</span><svg class="accordion__chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+              <div class="accordion__a faq-item__a"><p>In ChatGPT, turn on developer mode, add a connector and paste the server address: <code data-mcp-url>…/functions/v1/mcp</code>. Then sign in with your GenGenAI account. Step-by-step on the <a href="../connector/">connector page</a>.</p></div>
+            </details>
+            <details class="accordion faq-item" id="faq-claude" data-tags="connector">
+              <summary class="accordion__q"><span class="faq-item__tiles" aria-hidden="true"><span class="artifact artifact--provider artifact--sm" data-provider="claude" data-tool="claude-code" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/claude-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/claude-256.png" width="32" height="32" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="faq-item__q">Add GenGenAI to Claude</span><svg class="accordion__chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+              <div class="accordion__a faq-item__a"><p>On claude.ai, open the connector settings, choose “Add custom connector” and paste <code data-mcp-url>…/functions/v1/mcp</code>.</p><ul><li>The free plan allows one custom connector: remove another one to add GenGenAI.</li><li>An “Unverified” label is normal for a connector added by address.</li><li>Sign-in fails? Disconnect GenGenAI in the connector list, then connect again.</li></ul></div>
+            </details>
+            <details class="accordion faq-item" id="faq-claudecode" data-tags="connector">
+              <summary class="accordion__q"><span class="faq-item__tiles" aria-hidden="true"><span class="artifact artifact--provider artifact--sm" data-provider="claude-code" data-tool="claude-code" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/claude-code-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/claude-code-256.png" width="32" height="32" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="faq-item__q">Add GenGenAI to Claude Code</span><svg class="accordion__chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+              <div class="accordion__a faq-item__a"><p>Run <code>claude mcp add --transport http gengen</code> followed by the server address, then type <code>/mcp</code> in Claude Code and sign in in the browser.</p><p>Claude Code shows results as text, not cards. That is expected.</p></div>
+            </details>
+            <details class="accordion faq-item" id="faq-cursor" data-tags="connector">
+              <summary class="accordion__q"><span class="faq-item__tiles" aria-hidden="true"><span class="artifact artifact--provider artifact--sm" data-provider="cursor" data-tool="cursor" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/cursor-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/cursor-256.png" width="32" height="32" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="faq-item__q">Add GenGenAI to Cursor</span><svg class="accordion__chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+              <div class="accordion__a faq-item__a"><p>Use the install link on the <a href="../connector/">connector page</a>. Then open Cursor’s MCP settings, check that GenGenAI is active and click its sign-in button.</p></div>
+            </details>
+            <details class="accordion faq-item" id="faq-codex" data-tags="connector">
+              <summary class="accordion__q"><span class="faq-item__tiles" aria-hidden="true"><span class="artifact artifact--provider artifact--sm" data-provider="codex" data-tool="codex" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/codex-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/codex-256.png" width="32" height="32" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="faq-item__q">Add GenGenAI to Codex</span><svg class="accordion__chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+              <div class="accordion__a faq-item__a"><p>Add a <code>[mcp_servers.gengen]</code> section to <code>~/.codex/config.toml</code> with <code>url</code> set to the server address. The exact snippet is on the <a href="../connector/">connector page</a>.</p></div>
+            </details>
+            <details class="accordion faq-item" id="faq-others" data-tags="connector">
+              <summary class="accordion__q"><span class="faq-item__tiles" aria-hidden="true"><span class="artifact artifact--provider artifact--sm" data-provider="gemini-cli" data-tool="gemini-cli" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/gemini-cli-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/gemini-cli-256.png" width="32" height="32" alt="" decoding="async" loading="lazy" draggable="false"></picture></span><span class="artifact artifact--provider artifact--sm" data-provider="copilot" data-tool="copilot" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/copilot-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/copilot-256.png" width="32" height="32" alt="" decoding="async" loading="lazy" draggable="false"></picture></span><span class="artifact artifact--provider artifact--sm" data-provider="windsurf" data-tool="windsurf" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/windsurf-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/windsurf-256.png" width="32" height="32" alt="" decoding="async" loading="lazy" draggable="false"></picture></span><span class="artifact artifact--provider artifact--sm" data-provider="kimi" data-tool="kimi" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/kimi-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/kimi-256.png" width="32" height="32" alt="" decoding="async" loading="lazy" draggable="false"></picture></span><span class="artifact artifact--provider artifact--sm" data-provider="antigravity" data-tool="antigravity" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/antigravity-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/antigravity-256.png" width="32" height="32" alt="" decoding="async" loading="lazy" draggable="false"></picture></span><span class="artifact artifact--provider artifact--sm" data-provider="opencode" data-tool="opencode" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/opencode-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/opencode-256.png" width="32" height="32" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="faq-item__q">Gemini CLI, Copilot, Windsurf, Kimi, Antigravity, OpenCode</span><svg class="accordion__chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+              <div class="accordion__a faq-item__a"><p>They use the standard MCP over HTTP setup with the same address. If your assistant cannot sign in with OAuth, create a personal token (it starts with <code>ggc_</code>) in your <a href="../account/">account</a> and use it as a bearer token.</p></div>
+            </details>
+            <details class="accordion faq-item" id="faq-noaudit" data-tags="connector">
+              <summary class="accordion__q"><span class="faq-item__q">The connector says I can’t run an evaluation</span><svg class="accordion__chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
+              <div class="accordion__a faq-item__a"><p>Your last evaluation may be less than 30 days old, publishing may be blocked, or the assistant is signed in with another account. Check the account used in the assistant, then see the <a href="../access/">access page</a>. The connector never sells anything: payment happens on the website only.</p></div>
+            </details>
+          </div>
+          <div class="state faq-empty" hidden data-support-empty>
+            <svg class="state__icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg>
+            <h3 class="state__title" data-empty-title data-template="No question matches “{q}”"></h3>
+            <p class="state__text">Try another word, or write to us: a person reads every message.</p>
+            <div class="state__actions"><button class="btn btn--secondary" type="button" data-support-reset>Show all questions</button><a class="btn btn--ghost" href="#support-contact">Write to us</a></div>
+          </div>
+        </section>
+
+        <section class="support-section support-contact" id="support-contact" aria-labelledby="support-contact-title">
+          <div class="support-section__head">
+            <h2 class="support-section__title" id="support-contact-title">Talk to a person</h2>
+          </div>
+          <div class="contact-grid" data-reveal-stagger>
+            <article class="contact-card contact-card--main" data-subject="GenGenAI.org support" data-body="Account email:
+Assistant used (ChatGPT, Claude, Claude Code, Cursor…):
+What I did and the exact error:
+Approximate date and time:
+" data-copied="Address copied">
+              <h3 class="contact-card__label">Email</h3>
+              <p class="contact-card__value" data-support-email><mark class="tbc">[to be completed: support email address]</mark></p>
+              <div class="actions contact-card__actions" hidden data-support-email-actions>
+                <a class="btn btn--primary" href="#" data-support-mailto>Write to us<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+                <button class="btn btn--secondary" type="button" data-support-copy><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="8.5" y="8.5" width="11" height="11" rx="2.5"/><path d="M15.5 8.5V6a1.5 1.5 0 0 0-1.5-1.5H6A1.5 1.5 0 0 0 4.5 6v8A1.5 1.5 0 0 0 6 15.5h2.5"/></svg>Copy address</button>
+              </div>
+              <dl class="contact-card__facts">
+                <div><dt>Response time</dt><dd>We aim to reply within <mark class="tbc">[to be completed: time]</mark>. Data requests are answered within one month at most.</dd></div>
+              </dl>
+              <p class="contact-card__lang">Languages: <mark class="tbc">[to be completed: French, English?]</mark></p>
+            </article>
+            <article class="contact-card">
+              <h3 class="contact-card__label">To help us help you, include</h3>
+              <div class="contact-card__list contact-card__list--ok"><ul><li>the email address of your GenGenAI account</li><li>the assistant you used (ChatGPT, Claude, Claude Code, Cursor…)</li><li>what you did, and the exact error message</li><li>the approximate date and time</li></ul></div>
+              <h3 class="contact-card__label">Never send</h3>
+              <div class="contact-card__list contact-card__list--no"><ul><li>passwords or access tokens</li><li>your card number</li><li>the content of your files</li></ul></div>
+              <p class="contact-card__security">Found a security issue? Write to <mark class="tbc">[to be completed: security address]</mark> privately, without making it public.</p>
+            </article>
+          </div>
+        </section>
       </div>
     </main>
     </div>
