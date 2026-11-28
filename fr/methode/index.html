@@ -4,38 +4,35 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>La méthode · GenGen.dev</title>
-    <meta name="description" content="Cinq familles de preuves, un calcul 100 % déterministe, aucune question.">
+    <meta name="description" content="Comment fonctionne GenGen.dev : votre agent de code examine votre propre machine et vos dépôts, renvoie des preuves structurées via le MCP GenGen, et nous calculons un score vérifié. Anti-triche inclus.">
     <meta name="color-scheme" content="light dark">
     <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbfbfa">
     <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121212">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-    <script>(function(){try{var t=localStorage.getItem("gg-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}})();(function(){var d=document.documentElement;d.classList.add("gg-js");setTimeout(function(){if(!d.classList.contains("gg-motion"))d.classList.remove("gg-js")},2500)})();</script>
-    <link rel="canonical"  href="https://gengenai.org/fr/methode/">
-    <link rel="alternate"  hreflang="fr" href="https://gengenai.org/fr/methode/">
-    <link rel="alternate"  hreflang="en" href="https://gengenai.org/method/">
-    <link rel="alternate"  hreflang="x-default" href="https://gengenai.org/method/">
+    <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <script>(function(){try{var t=localStorage.getItem("gg-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}})();(function(){var d=document.documentElement;d.classList.add("gg-js");addEventListener("pagereveal",function(e){if(e.viewTransition)d.classList.add("gg-vt")});setTimeout(function(){if(!d.classList.contains("gg-motion"))d.classList.remove("gg-js")},2500)})();</script>
+    <link rel="canonical"  href="https://www.gengenai.org/fr/methode/">
+    <link rel="alternate"  hreflang="fr" href="https://www.gengenai.org/fr/methode/">
+    <link rel="alternate"  hreflang="en" href="https://www.gengenai.org/method/">
+    <link rel="alternate"  hreflang="x-default" href="https://www.gengenai.org/method/">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="GenGen.dev">
     <meta property="og:title" content="La méthode · GenGen.dev">
-    <meta property="og:description" content="Cinq familles de preuves, un calcul 100 % déterministe, aucune question.">
+    <meta property="og:description" content="Comment fonctionne GenGen.dev : votre agent de code examine votre propre machine et vos dépôts, renvoie des preuves structurées via le MCP GenGen, et nous calculons un score vérifié. Anti-triche inclus.">
     <meta property="og:locale" content="fr_FR">
-    <meta property="og:url" content="https://gengenai.org/fr/methode/">
+    <meta property="og:url" content="https://www.gengenai.org/fr/methode/">
     <meta name="twitter:card" content="summary">
-    <script type="module" crossorigin src="/assets/main-DiXcYWN9.js"></script>
-    <script type="module" crossorigin src="/assets/method-BWpa_EEU.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/main-x83dnIt1.css">
+    <script type="module" crossorigin src="/assets/main-CeGwUBJL.js"></script>
+    <script type="module" crossorigin src="/assets/score-ring-BXKs-7zp.js"></script>
+    <script type="module" crossorigin src="/assets/stage-DsPxr2ov.js"></script>
+    <script type="module" crossorigin src="/assets/tamper-label-BGMmkCPM.js"></script>
+    <script type="module" crossorigin src="/assets/method-BCbeFLYo.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/main-6vy3e7rY.css">
+    <link rel="stylesheet" crossorigin href="/assets/method-C3WbSQuz.css">
+    <link rel="stylesheet" crossorigin href="/assets/doc-kit-CHGLkWEo.css">
   </head>
   <body>
     <a class="skip-link" href="#main">Aller au contenu</a>
-<script>(function(){try{if(localStorage.getItem("gg-promo-hack-2026"))document.documentElement.classList.add("gg-promo-off")}catch(e){}})();</script>
-<div class="promo" data-gg-promo>
-  <div class="promo__bar">
-    <a class="promo__link" href="/fr/tarif/?code=OPENAIHACK#checkout" aria-label="Black Friday et hackathon OpenAI : votre évaluation est gratuite aujourd&#39;hui avec le code OPENAIHACK">
-      <span class="promo__rail" aria-hidden="true" data-gg-promo-rail><span class="promo__group"><span class="promo__word promo__word--g1">Black Friday</span><span class="promo__script">gratuit aujourd&#39;hui</span><span class="promo__word promo__word--g2">Hackathon OpenAI</span><span class="promo__script">gratuit aujourd&#39;hui</span><span class="promo__word promo__word--g3">Black Friday</span><span class="promo__script">gratuit aujourd&#39;hui</span><span class="promo__word promo__word--g4">Hackathon OpenAI</span><span class="promo__script">gratuit aujourd&#39;hui</span><span class="promo__word promo__word--g5">Black Friday</span><span class="promo__script">gratuit aujourd&#39;hui</span><span class="promo__word promo__word--g6">Hackathon OpenAI</span><span class="promo__script">gratuit aujourd&#39;hui</span></span><span class="promo__group" aria-hidden="true"><span class="promo__word promo__word--g1">Black Friday</span><span class="promo__script">gratuit aujourd&#39;hui</span><span class="promo__word promo__word--g2">Hackathon OpenAI</span><span class="promo__script">gratuit aujourd&#39;hui</span><span class="promo__word promo__word--g3">Black Friday</span><span class="promo__script">gratuit aujourd&#39;hui</span><span class="promo__word promo__word--g4">Hackathon OpenAI</span><span class="promo__script">gratuit aujourd&#39;hui</span><span class="promo__word promo__word--g5">Black Friday</span><span class="promo__script">gratuit aujourd&#39;hui</span><span class="promo__word promo__word--g6">Hackathon OpenAI</span><span class="promo__script">gratuit aujourd&#39;hui</span></span></span>
-    </a>
-    <button class="promo__close" type="button" aria-label="Fermer l&#39;offre" data-gg-promo-close><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3.5 3.5l9 9m0-9l-9 9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" fill="none"/></svg></button>
-  </div>
-</div>
 
 <header class="site-header" data-gg-header>
   <div class="container site-header__bar">
@@ -70,40 +67,246 @@
 </div>
 <p id="gg-copy-prompt-desc" hidden>Copie un prompt pour votre agent IA</p>
 <div class="sheet">
-    <main id="main" class="page editorial-page" tabindex="-1">
-      <section class="page-hero container">
-        <p class="eyebrow">GenGen.dev</p>
-        <h1 class="page-hero__title">La méthode</h1>
-        <p class="lead page-hero__lead">Cinq familles de preuves, un calcul 100 % déterministe, aucune question.</p>
-      </section>
-      <div class="container page-body" data-gg-root>
-        <div class="state state--soon">
-          <p class="state__title">Bientôt disponible</p>
-          <p class="state__text">La page est prête. Le contenu arrive.</p>
+<script>(function(){try{if(localStorage.getItem("gg-promo-hack-2026"))document.documentElement.classList.add("gg-promo-off")}catch(e){}})();</script>
+<div class="promo" data-gg-promo>
+  <div class="promo__bar">
+    <a class="promo__link" href="/fr/tarif/?code=OPENAIHACK#checkout" aria-label="Black Friday et hackathon OpenAI : votre évaluation est gratuite aujourd&#39;hui avec le code OPENAIHACK">
+      <span class="promo__rail" aria-hidden="true" data-gg-promo-rail><span class="promo__group"><span class="promo__word promo__word--g1">Black Friday</span><span class="promo__script">Gratuit aujourd&#39;hui</span><span class="promo__word promo__word--g2">Hackathon OpenAI</span><span class="promo__script">Gratuit aujourd&#39;hui</span><span class="promo__word promo__word--g3">Black Friday</span><span class="promo__script">Gratuit aujourd&#39;hui</span><span class="promo__word promo__word--g4">Hackathon OpenAI</span><span class="promo__script">Gratuit aujourd&#39;hui</span><span class="promo__word promo__word--g5">Black Friday</span><span class="promo__script">Gratuit aujourd&#39;hui</span><span class="promo__word promo__word--g6">Hackathon OpenAI</span><span class="promo__script">Gratuit aujourd&#39;hui</span></span><span class="promo__group" aria-hidden="true"><span class="promo__word promo__word--g1">Black Friday</span><span class="promo__script">Gratuit aujourd&#39;hui</span><span class="promo__word promo__word--g2">Hackathon OpenAI</span><span class="promo__script">Gratuit aujourd&#39;hui</span><span class="promo__word promo__word--g3">Black Friday</span><span class="promo__script">Gratuit aujourd&#39;hui</span><span class="promo__word promo__word--g4">Hackathon OpenAI</span><span class="promo__script">Gratuit aujourd&#39;hui</span><span class="promo__word promo__word--g5">Black Friday</span><span class="promo__script">Gratuit aujourd&#39;hui</span><span class="promo__word promo__word--g6">Hackathon OpenAI</span><span class="promo__script">Gratuit aujourd&#39;hui</span></span></span>
+    </a>
+    <button class="promo__close" type="button" aria-label="Fermer l&#39;offre" data-gg-promo-close><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3.5 3.5l9 9m0-9l-9 9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" fill="none"/></svg></button>
+  </div>
+</div>
+    <main id="main" class="page mt" tabindex="-1">
+      <section class="mt-hero container">
+        <p class="eyebrow reveal">La méthode</p>
+        <h1 class="display mt-hero__title reveal">Votre niveau IA, <span class="inline-artifact"><span class="artifact artifact--score" aria-hidden="true"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="15" class="artifact__track"/><circle cx="20" cy="20" r="15" class="artifact__value" stroke-dasharray="94.25" stroke-dashoffset="24.50"/></svg><span class="artifact__num">74</span></span></span> prouvé par votre propre agent.</h1>
+        <p class="lead mt-hero__lead reveal">Une évaluation par preuves vérifiables. Votre agent de code passe votre machine et vos dépôts au crible de notre liste de contrôle et renvoie des preuves structurées. Nous calculons un score vérifié sur 100. Nous ne voyons jamais votre code.</p>
+        <div class="actions reveal">
+          <button class="btn btn--primary copy-cta" type="button" data-gg-copy-prompt aria-describedby="gg-copy-prompt-desc"><span data-copy-label>Copier le prompt</span><span class="copy-cta__icons" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="8.5" y="8.5" width="11" height="11" rx="2.5"/><path d="M15.5 8.5V6a1.5 1.5 0 0 0-1.5-1.5H6A1.5 1.5 0 0 0 4.5 6v8A1.5 1.5 0 0 0 6 15.5h2.5"/></svg><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span></button>
+          <a class="btn btn--secondary" href="#anti-cheat">Voir l&#39;anti-triche <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
-      </div>
+      </section>
+
+      <section class="main-col mt-steps" aria-labelledby="steps-title">
+        <div class="dk-head dk-head--center">
+          <p class="eyebrow">Comment ça marche</p>
+          <h2 class="heading" id="steps-title">Cinq étapes. Vous ne faites que les deux premières.</h2>
+        </div>
+        <ol class="mt-steps__list" data-reveal-stagger>
+          <li class="mt-step mt-step--you"><span class="mt-step__n">1</span><h3 class="feature-label">Copiez le prompt</h3><p>Un clic. Le prompt explique à votre agent comment connecter GenGen et quoi chercher.</p>
+            <div class="mt-step__cta"><button class="btn btn--primary btn--sm copy-cta" type="button" data-gg-copy-prompt aria-describedby="gg-copy-prompt-desc"><span data-copy-label>Copiez le prompt</span><span class="copy-cta__icons" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="8.5" y="8.5" width="11" height="11" rx="2.5"/><path d="M15.5 8.5V6a1.5 1.5 0 0 0-1.5-1.5H6A1.5 1.5 0 0 0 4.5 6v8A1.5 1.5 0 0 0 6 15.5h2.5"/></svg><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span></button></div></li>
+          <li class="mt-step mt-step--you"><span class="mt-step__n">2</span><h3 class="feature-label">Donnez-le à votre agent de code</h3><p>Claude Code, Codex, Cursor, Gemini CLI, Copilot. Collez-le, connectez-vous une fois dans le navigateur.</p>
+            <div class="mt-step__tiles" aria-hidden="true"><span class="artifact artifact--provider artifact--sm" data-provider="claude_code" data-tool="claude-code" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/claude-code-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/claude-code-256.png" width="32" height="32" alt="" decoding="async" loading="lazy" draggable="false"></picture></span><span class="artifact artifact--provider artifact--sm" data-provider="codex" data-tool="codex" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/codex-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/codex-256.png" width="32" height="32" alt="" decoding="async" loading="lazy" draggable="false"></picture></span><span class="artifact artifact--provider artifact--sm" data-provider="cursor" data-tool="cursor" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/cursor-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/cursor-256.png" width="32" height="32" alt="" decoding="async" loading="lazy" draggable="false"></picture></span><span class="artifact artifact--provider artifact--sm" data-provider="gemini-cli" data-tool="gemini-cli" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/gemini-cli-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/gemini-cli-256.png" width="32" height="32" alt="" decoding="async" loading="lazy" draggable="false"></picture></span><span class="artifact artifact--provider artifact--sm" data-provider="copilot" data-tool="copilot" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/copilot-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/copilot-256.png" width="32" height="32" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></div>
+            <a class="link mt-step__link" href="/fr/connecteur/">Connecter votre agent</a></li>
+          <li class="mt-step"><span class="mt-step__n">3</span><h3 class="feature-label">Votre agent enquête</h3><p>Sur votre machine, il examine vos dépôts, votre configuration d&#39;agents et votre historique selon notre liste de contrôle. Votre code reste où il est.</p></li>
+          <li class="mt-step"><span class="mt-step__n">4</span><h3 class="feature-label">Il renvoie des preuves</h3><p>Des faits structurés, pas des fichiers, repartent via le MCP GenGen. Vous pouvez tous les lire.</p></li>
+          <li class="mt-step"><span class="mt-step__n">5</span><h3 class="feature-label">Vous obtenez un score vérifié</h3><p>Calcul déterministe, contrôles anti-triche, un score sur 100 et un niveau. Vous décidez s&#39;il devient public.</p></li>
+        </ol>
+      </section>
+
+      <section class="section main-col mt-pipeline" aria-labelledby="pipe-title">
+        <div class="dk-head dk-head--center">
+          <p class="eyebrow">Où vont vos données</p>
+          <h2 class="heading" id="pipe-title">Votre machine cherche. Nous calculons.</h2>
+          <p>Seules des preuves structurées passent la frontière. Chaque point remonte à quelque chose que votre agent peut montrer.</p>
+        </div>
+        <div class="mt-pipe reveal" data-mt-pipe>
+          <div class="mt-pipe__col mt-pipe__col--src">
+            <h3 class="mt-pipe__label">Sur votre machine</h3>
+            <ul class="mt-src" data-reveal-stagger>
+              <li class="mt-src__item">
+                <span class="mt-src__art mt-src__art--files" aria-hidden="true"><code>git log</code><code>.github/</code></span>
+                <span class="mt-src__txt"><strong>Dépôts et historique git</strong><span>Travail livré, revues, CI et tests, depuis quand et à quel rythme.</span></span>
+              </li>
+              <li class="mt-src__item">
+                <span class="mt-src__art mt-src__art--files" aria-hidden="true"><code>AGENTS.md</code><code>skills/</code></span>
+                <span class="mt-src__txt"><strong>Votre configuration IA</strong><span>Instructions d&#39;agents, skills, hooks, sous-agents, SDK IA.</span></span>
+              </li>
+              <li class="mt-src__item">
+                <span class="mt-src__art mt-src__art--tiles" aria-hidden="true"><span class="artifact artifact--provider artifact--sm" data-provider="claude_code" data-tool="claude-code" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/claude-code-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/claude-code-256.png" width="32" height="32" alt="" decoding="async" loading="lazy" draggable="false"></picture></span><span class="artifact artifact--provider artifact--sm" data-provider="codex" data-tool="codex" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/codex-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/codex-256.png" width="32" height="32" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span>
+                <span class="mt-src__txt"><strong>Usage des agents</strong><span>Sessions et outils de Claude Code et Codex, sous forme de compteurs.</span></span>
+              </li>
+              <li class="mt-src__item">
+                <span class="mt-src__art mt-src__art--files" aria-hidden="true"><code>.mcp.json</code></span>
+                <span class="mt-src__txt"><strong>MCP et outils</strong><span>Les serveurs MCP que vous avez configurés et les outils appelés par vos agents.</span></span>
+              </li>
+            </ul>
+          </div>
+          <svg class="mt-wires mt-wires--in" viewBox="0 0 100 400" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+            <path d="M0 50 C 55 50, 45 200, 100 200"/>
+            <path d="M0 150 C 55 150, 45 200, 100 200"/>
+            <path d="M0 250 C 55 250, 45 200, 100 200"/>
+            <path d="M0 350 C 55 350, 45 200, 100 200"/>
+          </svg>
+          <p class="mt-pipe__wire"><span>Preuves structurées · MCP GenGen</span></p>
+          <div class="mt-pipe__col mt-pipe__col--chk">
+            <h3 class="mt-pipe__label">Chez GenGen</h3>
+            <ul class="mt-chk" data-reveal-stagger>
+              <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Format des preuves</span></li>
+              <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Recoupement entre sources</span></li>
+              <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Détection d&#39;injection et de fraude</span></li>
+              <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Plafonds sans livraison prouvée</span></li>
+              <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Empreinte des preuves (SHA-256)</span></li>
+            </ul>
+          </div>
+          <svg class="mt-wires mt-wires--out" viewBox="0 0 100 400" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+            <path d="M0 200 L 100 200"/>
+          </svg>
+          <div class="mt-pipe__col mt-pipe__col--out">
+            <h3 class="mt-pipe__label">Score vérifié</h3>
+            <div class="mt-out">
+              <span class="badge badge--outline mt-out__sample">Exemple</span>
+              <div data-mt-ring></div>
+              <p class="mt-out__tier">Power User</p>
+              <p class="mt-out__cap">Déterministe. Aucune IA dans le calcul.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section main-col mt-families" aria-labelledby="fam-title">
+        <div class="dk-head">
+          <p class="eyebrow">Ce qui est mesuré</p>
+          <h2 class="heading" id="fam-title">Cinq familles, 100 points</h2>
+          <p>Chaque famille a un plafond. Impossible d&#39;en gonfler une pour masquer une autre.</p>
+        </div>
+        <div data-gg-root data-mt-families></div>
+      </section>
+
+      <section class="main-col mt-evidence" aria-labelledby="ev-title">
+        <div class="dk-head dk-head--center">
+          <p class="eyebrow">Niveaux de preuve</p>
+          <h2 class="heading" id="ev-title">Le prouvé compte. Le déclaré, non.</h2>
+        </div>
+        <ul class="mt-ev" data-reveal-stagger>
+          <li class="mt-ev__card mt-ev__card--proven"><span class="mt-ev__pts">Points complets</span><h3 class="card-title">Prouvé</h3><p>Ce que chacun peut vérifier : un dépôt public, une pull request fusionnée, un horodatage sur un serveur.</p></li>
+          <li class="mt-ev__card mt-ev__card--observed"><span class="mt-ev__pts">Compté, plafonné</span><h3 class="card-title">Observé</h3><p>Trouvé par votre agent sur votre machine et cohérent avec tout le reste de son rapport.</p></li>
+          <li class="mt-ev__card mt-ev__card--declared"><span class="mt-ev__pts">0 point</span><h3 class="card-title">Déclaré</h3><p>Tout ce que vous dites de vous, votre LinkedIn, votre intitulé de poste, ce que vous dites à votre agent.</p></li>
+        </ul>
+      </section>
+
+      <section class="section main-col mt-levels" aria-labelledby="lv-title">
+        <div class="dk-head">
+          <p class="eyebrow">Niveaux</p>
+          <h2 class="heading" id="lv-title">Quatre niveaux, et un cinquième honnête</h2>
+          <p>Le niveau suit le score, avec deux verrous. Et désolés si votre niveau n&#39;est pas à la hauteur.</p>
+        </div>
+        <div class="mt-lv reveal" data-mt-levels></div>
+      </section>
+
+      <section class="section main-col mt-cheat" id="anti-cheat" aria-labelledby="cheat-title">
+        <div class="mt-cheat__grid">
+          <div class="mt-cheat__copy">
+            <p class="eyebrow">Anti-triche</p>
+            <h2 class="heading" id="cheat-title">Essayez de truquer, et tout le monde le saura</h2>
+            <p class="mt-cheat__lead">Votre agent travaille pour vous, donc nous partons du principe que quelqu&#39;un essaiera. Dès que nous le détectons, votre profil est marqué publiquement.</p>
+            <ul class="mt-cheat__list" data-reveal-stagger>
+              <li><h3 class="feature-label">Injection de prompt</h3><p>Des instructions cachées dans un dépôt ou un fichier, écrites pour orienter le rapport de l&#39;agent.</p></li>
+              <li><h3 class="feature-label">Manipuler l&#39;agent</h3><p>Demander à votre agent de gonfler, d&#39;omettre ou d&#39;inventer des résultats.</p></li>
+              <li><h3 class="feature-label">Fausses preuves</h3><p>Rapports modifiés, dépôts fabriqués, historique emprunté, résultats rejoués.</p></li>
+            </ul>
+          </div>
+          <figure class="mt-cheat__stage reveal">
+            <div class="mt-cheat__big" data-mt-tamper-lg></div>
+            <div class="mt-card" aria-label="Exemple: Profil d&#39;exemple" role="group">
+              <span class="badge badge--outline mt-card__tag">Exemple</span>
+              <div class="mt-card__head"><span class="mt-card__avatar" aria-hidden="true">EP</span><div><p class="mt-card__name">Profil d&#39;exemple</p><p class="mt-card__role">Développeur indépendant</p></div></div>
+              <div class="mt-card__label" data-mt-tamper-md></div>
+              <div class="mt-card__score"><span class="mt-card__ring" aria-hidden="true"></span><span>Score suspendu</span></div>
+              <div class="mt-card__lines" aria-hidden="true"><i></i><i></i><i></i></div>
+            </div>
+            <figcaption class="mt-cheat__cap">Affiché sur votre profil public. La publication est bloquée 90 jours.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="main-col mt-rules" aria-labelledby="rules-title">
+        <div class="dk-head dk-head--center">
+          <p class="eyebrow">Les règles</p>
+          <h2 class="heading" id="rules-title">Conçu pour être difficile à truquer</h2>
+          <p>Les règles sont publiques. Les connaître n&#39;aide pas à tricher.</p>
+        </div>
+        <ol class="mt-rules__list" data-reveal-stagger>
+          <li><span class="mt-rules__n">01</span><h3 class="feature-label">Les preuves doivent concorder</h3><p>Chaque rapport est recoupé. Des preuves qui se contredisent valent zéro.</p></li>
+          <li><span class="mt-rules__n">02</span><h3 class="feature-label">Plafond à 50 sans livraison</h3><p>Pas de CI, pas de tests, rien de fusionné ? Le score ne dépasse pas 50.</p></li>
+          <li><span class="mt-rules__n">03</span><h3 class="feature-label">Preuves minces, pas de niveau</h3><p>Sous 25 % de couverture, nous ne donnons aucun niveau.</p></li>
+          <li><span class="mt-rules__n">04</span><h3 class="feature-label">Le volume ne rapporte rien</h3><p>Le nombre brut de tokens vaut zéro. Seuls l&#39;efficacité et l&#39;usage structuré des outils comptent.</p></li>
+          <li><span class="mt-rules__n">05</span><h3 class="feature-label">Mêmes preuves, même score</h3><p>Le calcul est déterministe. Aucun modèle ne vous note.</p></li>
+          <li><span class="mt-rules__n">06</span><h3 class="feature-label">Chaque résultat est scellé</h3><p>Chaque résultat reçoit une empreinte SHA-256 : personne ne peut le modifier ensuite. Pas même nous.</p></li>
+        </ol>
+      </section>
+
+      <section class="section main-col mt-terms" id="rules" aria-labelledby="terms-title">
+        <div class="mt-terms__wrap">
+          <div class="dk-head">
+            <p class="eyebrow">Le contrat</p>
+            <h2 class="heading" id="terms-title">Des règles simples. Pas de seconde chance un jour sans.</h2>
+            <p>Lisez-les avant de lancer. Elles s&#39;appliquent à tout le monde.</p>
+          </div>
+          <ol class="mt-terms__list" data-reveal-stagger>
+            <li><span class="mt-terms__n">1</span><div><h3>L&#39;évaluation est gratuite</h3><p>Lancez-la, voyez votre score tout de suite. Vous seul le voyez.</p></div></li>
+            <li><span class="mt-terms__n">2</span><div><h3>Publier coûte 5 €</h3><p>Annuaire, sceau et kit social. Vous payez après avoir vu votre résultat. Gratuit aujourd&#39;hui avec OPENAIHACK.</p></div></li>
+            <li><span class="mt-terms__n">3</span><div><h3>Les résultats sont verrouillés</h3><p>Pas de nouvelle tentative pour effacer un mauvais score. Une nouvelle évaluation tous les 30 jours.</p></div></li>
+            <li><span class="mt-terms__n">4</span><div><h3>Votre historique se voit</h3><p>Votre profil public affiche votre dernier résultat et le nombre d&#39;évaluations passées.</p></div></li>
+            <li class="mt-terms__warn"><span class="mt-terms__n">5</span><div><h3>Trichez une fois, attendez 90 jours</h3><p>Une fraude affiche le label sur votre profil et bloque la publication pendant 90 jours.</p></div></li>
+            <li><span class="mt-terms__n">6</span><div><h3>Partez quand vous voulez</h3><p>Supprimez votre compte gratuitement. Nous gardons un dossier anti-fraude minimal pendant 12 mois, pour qu&#39;un nouveau compte ne remette pas tout à zéro.</p></div></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section main-col mt-privacy" id="privacy" aria-labelledby="priv-title">
+        <div class="dk-head">
+          <p class="eyebrow">Vie privée</p>
+          <h2 class="heading" id="priv-title">Sûr et privé dès la conception</h2>
+          <p>L&#39;enquête se fait sur votre machine. Vous choisissez ce qui devient public, et vous pouvez tout supprimer.</p>
+        </div>
+        <div class="dk-split" data-reveal-stagger>
+          <ul class="dk-list dk-list--yes" aria-labelledby="read-title">
+            <li class="dk-list__head"><h3 class="dk-list__title" id="read-title">Ce qui arrive chez GenGen</h3></li>
+            <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div><strong>Votre connexion</strong><br><span data-mt-scopes>Google ou GitHub, pour rattacher le score à vous. Sur GitHub nous demandons {github}, en lecture seule.</span></div></li>
+            <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div><strong>Des preuves structurées</strong><br><span>Des chiffres et des faits : combien de pull requests fusionnées, quels fichiers IA existent, combien de serveurs MCP.</span></div></li>
+            <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><div><strong>Rien que vous n&#39;ayez vu</strong><br><span>Votre agent vous montre ce qu&#39;il envoie avant de l&#39;envoyer.</span></div></li>
+          </ul>
+          <ul class="dk-list dk-list--no" aria-labelledby="never-title">
+            <li class="dk-list__head"><h3 class="dk-list__title" id="never-title">Ce qui ne quitte jamais votre machine</h3></li>
+            <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg><div><strong>Votre code</strong><br><span>Aucun contenu de fichier, aucun diff, aucun nom de dépôt que vous gardez privé.</span></div></li>
+            <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg><div><strong>Vos prompts et conversations</strong><br><span>Aucun texte de conversation, aucun argument d&#39;outil, aucune sortie.</span></div></li>
+            <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg><div><strong>Vos secrets</strong><br><span>Aucune clé, aucun jeton, aucun fichier .env. Notre liste de contrôle dit à votre agent de les ignorer.</span></div></li>
+            <li><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg><div><strong>Une publication sans votre accord</strong><br><span>Votre profil devient public seulement après votre confirmation. Masquez tout client sous NDA.</span></div></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section--tight copy-col mt-faq" aria-labelledby="faq-title">
+        <h2 class="heading mt-faq__title" id="faq-title">Questions</h2>
+        <div class="accordion-list" data-mt-faq></div>
+      </section>
+
+      <section class="closing">
+        <div class="artifact-field" aria-hidden="true"><div class="artifact-field__lane artifact-field__lane--left"><div class="artifact-field__track"><span class="artifact-field__item" style="--o:0px"><span class="artifact artifact--provider artifact--xl" data-provider="claude-code" data-tool="claude-code" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/claude-code-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/claude-code-256.png" width="80" height="80" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-field__item" style="--o:37px"><span class="artifact artifact--provider artifact--xl" data-provider="cursor" data-tool="cursor" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/cursor-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/cursor-256.png" width="80" height="80" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-field__item" style="--o:14px"><span class="artifact artifact--provider artifact--xl" data-provider="gemini-cli" data-tool="gemini-cli" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/gemini-cli-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/gemini-cli-256.png" width="80" height="80" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-field__item" style="--o:51px"><span class="artifact artifact--provider artifact--xl" data-provider="windsurf" data-tool="windsurf" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/windsurf-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/windsurf-256.png" width="80" height="80" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-field__item" style="--o:28px"><span class="artifact artifact--provider artifact--xl" data-provider="claude-code" data-tool="claude-code" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/claude-code-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/claude-code-256.png" width="80" height="80" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-field__item" style="--o:5px"><span class="artifact artifact--provider artifact--xl" data-provider="cursor" data-tool="cursor" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/cursor-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/cursor-256.png" width="80" height="80" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-field__item" style="--o:42px"><span class="artifact artifact--provider artifact--xl" data-provider="gemini-cli" data-tool="gemini-cli" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/gemini-cli-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/gemini-cli-256.png" width="80" height="80" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-field__item" style="--o:19px"><span class="artifact artifact--provider artifact--xl" data-provider="windsurf" data-tool="windsurf" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/windsurf-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/windsurf-256.png" width="80" height="80" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span></div></div><div class="artifact-field__lane artifact-field__lane--right"><div class="artifact-field__track"><span class="artifact-field__item" style="--o:0px"><span class="artifact artifact--provider artifact--xl" data-provider="codex" data-tool="codex" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/codex-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/codex-256.png" width="80" height="80" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-field__item" style="--o:37px"><span class="artifact artifact--provider artifact--xl" data-provider="copilot" data-tool="copilot" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/copilot-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/copilot-256.png" width="80" height="80" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-field__item" style="--o:14px"><span class="artifact artifact--provider artifact--xl" data-provider="kimi" data-tool="kimi" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/kimi-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/kimi-256.png" width="80" height="80" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-field__item" style="--o:51px"><span class="artifact artifact--provider artifact--xl" data-provider="antigravity" data-tool="antigravity" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/antigravity-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/antigravity-256.png" width="80" height="80" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-field__item" style="--o:28px"><span class="artifact artifact--provider artifact--xl" data-provider="codex" data-tool="codex" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/codex-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/codex-256.png" width="80" height="80" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-field__item" style="--o:5px"><span class="artifact artifact--provider artifact--xl" data-provider="copilot" data-tool="copilot" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/copilot-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/copilot-256.png" width="80" height="80" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-field__item" style="--o:42px"><span class="artifact artifact--provider artifact--xl" data-provider="kimi" data-tool="kimi" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/kimi-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/kimi-256.png" width="80" height="80" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-field__item" style="--o:19px"><span class="artifact artifact--provider artifact--xl" data-provider="antigravity" data-tool="antigravity" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/apple/antigravity-256.webp"><img class="artifact__img ai-squircle" src="/icons/ai/apple/antigravity-256.png" width="80" height="80" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span></div></div></div>
+        <h2 class="closing-title">Êtes-vous de la génération générative ?</h2>
+        <p class="lead">Copiez le prompt, donnez-le à votre agent, lisez votre score vérifié avant tout le monde.</p>
+        <div class="actions">
+          <button class="btn btn--primary copy-cta" type="button" data-gg-copy-prompt aria-describedby="gg-copy-prompt-desc"><span data-copy-label>Copier le prompt</span><span class="copy-cta__icons" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="8.5" y="8.5" width="11" height="11" rx="2.5"/><path d="M15.5 8.5V6a1.5 1.5 0 0 0-1.5-1.5H6A1.5 1.5 0 0 0 4.5 6v8A1.5 1.5 0 0 0 6 15.5h2.5"/></svg><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span></button>
+          <a class="btn btn--secondary" href="/fr/connecteur/">Connecter votre IA <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </section>
     </main>
     </div>
 <footer class="site-footer">
-  <div class="container">
-    <div class="signal-wave" aria-hidden="true"></div>
-    <div class="site-footer__grid">
-      <div class="site-footer__about">
-        <a class="brand" href="/fr/" aria-label="GenGen.dev, accueil"><svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <div class="container site-footer__inner">
+    <a class="brand" href="/fr/" aria-label="GenGen.dev, accueil"><svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
   <rect width="32" height="32" rx="9" fill="var(--mark-bg)"/>
   <path d="M16 7.5a8.5 8.5 0 1 1-8.1 5.9" fill="none" stroke="var(--mark-fg)" stroke-width="3" stroke-linecap="round"/>
   <circle cx="16" cy="16" r="3.2" fill="var(--mark-fg)"/>
 </svg><span class="brand__name" aria-hidden="true">GenGen<span class="brand__tld">.dev</span></span></a>
-        <p>Votre vrai niveau en IA, mesuré sur des preuves que chacun peut vérifier. Aucun questionnaire, aucune auto-évaluation.</p>
-      </div>
-      <div class="site-footer__col"><h2>Produit</h2><ul><li><a href="/fr/annuaire/">Annuaire</a></li><li><a href="/fr/verifier/">Vérifier un prestataire</a></li><li><a href="/fr/tarif/">Tarif</a></li></ul></div>
-      <div class="site-footer__col"><h2>Ressources</h2><ul><li><a href="/fr/methode/">Méthode</a></li><li><a href="/fr/connecteur/">Connecter votre IA</a></li><li><a href="/fr/scanner/">Scanner local</a></li><li><a href="/fr/presse/">Kit presse</a></li></ul></div>
-      <div class="site-footer__col"><h2>Légal</h2><ul><li><a href="/fr/confidentialite/">Confidentialité</a></li><li><a href="/fr/conditions/">Conditions d&#39;utilisation</a></li><li><a href="/fr/mentions-legales/">Mentions légales</a></li><li><a href="/fr/support/">Support</a></li></ul></div>
-      <div class="site-footer__col"><h2>Langue</h2><ul><li><a href="/method/" hreflang="en" lang="en" data-gg-lang-switch>English</a></li><li><span aria-current="true">Français</span></li></ul></div>
-    </div>
+    <p class="site-footer__tagline">Génération générative ou baratineur ? Prouvez-le.</p>
+    <nav class="site-footer__nav" aria-label="Liens du pied de page">
+      <ul><li><a href="/fr/annuaire/">Annuaire</a></li><li><a href="/fr/verifier/">Vérifier un prestataire</a></li><li><a href="/fr/tarif/">Tarif</a></li><li><a href="/fr/methode/">Méthode</a></li><li><a href="/fr/connecteur/">Connecter votre IA</a></li><li><a href="/fr/scanner/">Scanner local</a></li><li><a href="/fr/presse/">Kit presse</a></li></ul>
+    </nav>
     <div class="site-footer__bottom">
       <span>© 2026 GenGen.dev</span>
-      <span>Score déterministe. Aucune IA dans le calcul.</span>
+      <ul><li><a href="/fr/confidentialite/">Confidentialité</a></li><li><a href="/fr/conditions/">Conditions d&#39;utilisation</a></li><li><a href="/fr/mentions-legales/">Mentions légales</a></li><li><a href="/fr/support/">Support</a></li><li><a href="/method/" hreflang="en" lang="en" data-gg-lang-switch>English</a></li></ul>
     </div>
   </div>
   <div class="footer-wordmark" aria-hidden="true"><svg viewBox="0 0 1000 250" preserveAspectRatio="xMidYMin meet" focusable="false"><text x="500" y="236" text-anchor="middle" textLength="980" lengthAdjust="spacingAndGlyphs">GenGen</text></svg></div>

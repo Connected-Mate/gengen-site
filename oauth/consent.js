@@ -107,7 +107,11 @@ const STRINGS = {
     framedText: "Pour votre sécurité, l'autorisation ne peut pas se faire dans une page intégrée.",
     framedLink: "Ouvrir dans un nouvel onglet",
     scopes: {
-      "proofs:read": { title: "Lire vos évaluations", text: "Voir l'état de vos évaluations par preuves vérifiables et lancer un audit de vos preuves." },
+      "proofs:read": { title: "Lire vos évaluations", text: "Voir votre score et les résultats de votre évaluation." },
+      "evidence:submit": {
+        title: "Envoyer les preuves collectées par votre agent",
+        text: "Votre agent de code envoie des compteurs et des liens publics (dépôts, commits) pour votre évaluation — jamais votre code ni vos données personnelles.",
+      },
       "profile:publish": { title: "Publier votre profil vérifié", text: "Publier votre profil vérifié GenGen.dev, uniquement quand vous le confirmez." },
     },
     errors: {
@@ -207,7 +211,11 @@ const STRINGS = {
     framedText: "For your security, authorisation cannot happen inside an embedded page.",
     framedLink: "Open in a new tab",
     scopes: {
-      "proofs:read": { title: "Read your evaluations", text: "See the status of your evaluations based on verifiable proofs and start an audit of your proofs." },
+      "proofs:read": { title: "Read your evaluations", text: "See your score and evaluation results." },
+      "evidence:submit": {
+        title: "Submit evidence collected by your agent",
+        text: "Your coding agent sends counts and public links (repo URLs, commit SHAs) for your evaluation — never your code or personal data.",
+      },
       "profile:publish": { title: "Publish your verified profile", text: "Publish your GenGen.dev verified profile, only when you confirm it." },
     },
     errors: {
@@ -1016,7 +1024,10 @@ class ConsentApp {
         {
           requestId: "demo",
           client: { clientId: "demo", name: this.s.demoSampleName, known: "claude", redirectHost: "claude.ai", verified: true },
-          scopes: [{ id: "proofs:read", fr: "", en: "" }],
+          scopes: [
+            { id: "proofs:read", fr: "", en: "" },
+            { id: "evidence:submit", fr: "", en: "" },
+          ],
           person: { userId: "demo", provider: "github", githubLogin: "example-dev", displayAccount: "@example-dev", name: "Example Dev", avatarUrl: null },
           alreadyGranted: false,
           expiresAt: new Date(this.now() + 600000).toISOString(),
@@ -1028,7 +1039,7 @@ class ConsentApp {
       this.renderGrants(
         [
           { grantId: "demo-1", clientId: "demo-1", clientName: this.s.demoSampleName, known: "claude", scopes: ["proofs:read"], createdAt: new Date(this.now() - 12 * day).toISOString(), lastUsedAt: new Date(this.now() - day).toISOString() },
-          { grantId: "demo-2", clientId: "demo-2", clientName: "Cursor", known: "cursor", scopes: ["proofs:read", "profile:publish"], createdAt: new Date(this.now() - 40 * day).toISOString(), lastUsedAt: null },
+          { grantId: "demo-2", clientId: "demo-2", clientName: "Cursor", known: "cursor", scopes: ["proofs:read", "evidence:submit", "profile:publish"], createdAt: new Date(this.now() - 40 * day).toISOString(), lastUsedAt: null },
         ],
         true,
         { provider: "github", displayAccount: "@example-dev", avatarUrl: null },
@@ -1045,10 +1056,13 @@ class ConsentApp {
   }
 
   scopeText(scope) {
-    const id = typeof scope === "string" ? scope : scope?.id;
-    const mine = this.s.scopes[id];
-    if (mine) return mine;
-    const server = typeof scope === "object" ? displayName(this.locale === "en" ? scope.en : scope.fr, String(id ?? "")) : String(id ?? "");
+    const rawId = typeof scope === "string" ? scope : scope?.id;
+    const id = typeof rawId === "string" ? rawId : "";
+    // Own keys only: an id such as "constructor" or "__proto__" must not hit Object.prototype.
+    if (id && Object.prototype.hasOwnProperty.call(this.s.scopes, id)) return this.s.scopes[id];
+    // Unknown scope: server-provided text for this language (as plain text), else the id itself.
+    const fallback = displayName(id, "?");
+    const server = scope && typeof scope === "object" ? displayName(this.locale === "en" ? scope.en : scope.fr, fallback) : fallback;
     return { title: server, text: "" };
   }
 
