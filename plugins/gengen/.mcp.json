@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gengen": {
+      "type": "http",
+      "url": "${GENGEN_MCP_URL:-https://beiwzzofghpfcvvreapi.supabase.co/functions/v1/mcp}"
+    }
+  }
+}

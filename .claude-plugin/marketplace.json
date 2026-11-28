@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "gengen",
+  "description": "GenGen.dev: verified AI-usage profiles, from your AI assistant.",
+  "owner": {
+    "name": "Connected Mate",
+    "url": "https://gengenai.org"
+  },
+  "plugins": [
+    {
+      "name": "gengen",
+      "source": "./plugins/gengen",
+      "description": "Read your verified GenGen.dev score and check a contractor's verified profile. Evaluation by verifiable proofs, deterministic score.",
+      "category": "productivity",
+      "homepage": "https://gengenai.org/connector/"
+    }
+  ]
+}

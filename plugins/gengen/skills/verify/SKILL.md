@@ -1,0 +1,18 @@
+---
+name: verify
+description: Check whether a contractor or candidate has a published verified GenGen.dev profile.
+argument-hint: "<name, slug, #badge or GG-number>"
+disable-model-invocation: true
+---
+
+Look up "$ARGUMENTS" in the public GenGen.dev directory.
+
+1. Trim the text above. If it is empty, ask the user for a name, a profile slug, a badge such as `#0001` or a verification number such as `GG-2026-0001`, and stop.
+2. If it is longer than 120 characters, tell the user the search accepts 1 to 120 characters and ask for a shorter query. Do not call the tool.
+3. Call the `gengen_verify_vendor` tool of the `gengen` MCP server with `query` set to that text.
+4. If the tool answers that sign-in is required, say: run `/mcp`, pick `gengen`, choose **Authenticate**, sign in with GitHub or Google, approve, then run `/gengen:verify` again. Stop there.
+5. If the server cannot be reached, say it in one sentence and point to https://gengenai.org/verify/. Do not guess.
+6. If `found` is true, list each entry of `matches`, exactly as returned: `fullName` (with `roleTitle` and `employer` when present), verified GenGen.dev `score` and `tier`, `officialBadge` and verification number `certificateCode`, `verifiedAt` and `expiresAt` dates, the AI tools in `providers`, the code hosts in `platforms`, any `verifiedClients`, and the `publicUrl` link. If `expiresAt` is in the past, say the verified profile has expired.
+7. If `found` is false, say: no published verified GenGen.dev profile matches this query. Add that this says nothing about the person's skills: they may not have published a profile. Give the `directoryUrl` link. Never speculate.
+
+Answer in the language the user writes in (English by default). Never use the words "certification" or "certified".

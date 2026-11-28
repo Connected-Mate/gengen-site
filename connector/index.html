@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en" data-page="connector">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Connect your AI · GenGen.dev</title>
+    <meta name="description" content="Add the GenGen.dev MCP connector to Claude, ChatGPT, Codex, Cursor, Gemini CLI, Kimi, Copilot, Windsurf, Antigravity or OpenCode. One URL, browser sign-in.">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbfbfa">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121212">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <script>(function(){try{var t=localStorage.getItem("gg-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}})();(function(){var d=document.documentElement;d.classList.add("gg-js");setTimeout(function(){if(!d.classList.contains("gg-motion"))d.classList.remove("gg-js")},2500)})();</script>
+    <link rel="canonical"  href="https://gengenai.org/connector/">
+    <link rel="alternate"  hreflang="fr" href="https://gengenai.org/fr/connecteur/">
+    <link rel="alternate"  hreflang="en" href="https://gengenai.org/connector/">
+    <link rel="alternate"  hreflang="x-default" href="https://gengenai.org/connector/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="GenGen.dev">
+    <meta property="og:title" content="Connect your AI · GenGen.dev">
+    <meta property="og:description" content="Add the GenGen.dev MCP connector to Claude, ChatGPT, Codex, Cursor, Gemini CLI, Kimi, Copilot, Windsurf, Antigravity or OpenCode. One URL, browser sign-in.">
+    <meta property="og:locale" content="en_GB">
+    <meta property="og:url" content="https://gengenai.org/connector/">
+    <meta name="twitter:card" content="summary">
+    <script type="module" crossorigin src="/assets/main-DiXcYWN9.js"></script>
+    <script type="module" crossorigin src="/assets/stage-A4tp9gS2.js"></script>
+    <script type="module" crossorigin src="/assets/connector-DHMFMMWR.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/main-x83dnIt1.css">
+    <link rel="stylesheet" crossorigin href="/assets/connector-BsTuuqr8.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+<script>(function(){try{if(localStorage.getItem("gg-promo-hack-2026"))document.documentElement.classList.add("gg-promo-off")}catch(e){}})();</script>
+<div class="promo" data-gg-promo>
+  <div class="promo__bar">
+    <a class="promo__link" href="/pricing/?code=OPENAIHACK#checkout" aria-label="Black Friday and OpenAI hackathon: your evaluation is free today with code OPENAIHACK">
+      <span class="promo__rail" aria-hidden="true" data-gg-promo-rail><span class="promo__group"><span class="promo__word promo__word--g1">Black Friday</span><span class="promo__script">free today</span><span class="promo__word promo__word--g2">OpenAI Hackathon</span><span class="promo__script">free today</span><span class="promo__word promo__word--g3">Black Friday</span><span class="promo__script">free today</span><span class="promo__word promo__word--g4">OpenAI Hackathon</span><span class="promo__script">free today</span><span class="promo__word promo__word--g5">Black Friday</span><span class="promo__script">free today</span><span class="promo__word promo__word--g6">OpenAI Hackathon</span><span class="promo__script">free today</span></span><span class="promo__group" aria-hidden="true"><span class="promo__word promo__word--g1">Black Friday</span><span class="promo__script">free today</span><span class="promo__word promo__word--g2">OpenAI Hackathon</span><span class="promo__script">free today</span><span class="promo__word promo__word--g3">Black Friday</span><span class="promo__script">free today</span><span class="promo__word promo__word--g4">OpenAI Hackathon</span><span class="promo__script">free today</span><span class="promo__word promo__word--g5">Black Friday</span><span class="promo__script">free today</span><span class="promo__word promo__word--g6">OpenAI Hackathon</span><span class="promo__script">free today</span></span></span>
+    </a>
+    <button class="promo__close" type="button" aria-label="Close the offer" data-gg-promo-close><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M3.5 3.5l9 9m0-9l-9 9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" fill="none"/></svg></button>
+  </div>
+</div>
+
+<header class="site-header" data-gg-header>
+  <div class="container site-header__bar">
+    <div class="site-header__start">
+      <a class="brand" href="/" aria-label="GenGen.dev home"><svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect width="32" height="32" rx="9" fill="var(--mark-bg)"/>
+  <path d="M16 7.5a8.5 8.5 0 1 1-8.1 5.9" fill="none" stroke="var(--mark-fg)" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="16" cy="16" r="3.2" fill="var(--mark-fg)"/>
+</svg><span class="brand__name" aria-hidden="true">GenGen<span class="brand__tld">.dev</span></span></a>
+      <nav class="site-nav" aria-label="Main">
+        <ul><li><a class="nav-link" href="/directory/">Directory</a></li><li><a class="nav-link" href="/verify/">Verify a contractor</a></li><li><a class="nav-link" href="/method/">Method</a></li><li><a class="nav-link" href="/pricing/">Pricing</a></li></ul>
+      </nav>
+    </div>
+    <div class="site-header__tools">
+      <a class="nav-link lang-switch" href="/fr/connecteur/" hreflang="fr" lang="fr" aria-label="Lire cette page en français" data-gg-lang-switch>FR</a>
+      <button class="icon-btn theme-toggle" type="button" data-gg-theme-toggle data-pref="system" aria-label="Theme follows your system. Switch to light" data-label-system="Theme follows your system. Switch to light" data-label-light="Light theme. Switch to dark" data-label-dark="Dark theme. Switch back to system"><svg class="icon-auto" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17a8.5 8.5 0 0 0 0-17Z" fill="currentColor"/></svg><svg class="icon-sun" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg><svg class="icon-moon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg></button>
+      <a class="nav-link site-header__account" href="/sign-in/" data-gg-account data-href-account="/account/" data-label-account="Account">Sign in</a>
+      <button class="btn btn--primary copy-cta site-header__cta" type="button" data-gg-copy-prompt aria-describedby="gg-copy-prompt-desc"><span data-copy-label>Get your score</span><span class="copy-cta__icons" aria-hidden="true"><svg class="copy-cta__copy" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="8.5" y="8.5" width="11" height="11" rx="2.5"/><path d="M15.5 8.5V6a1.5 1.5 0 0 0-1.5-1.5H6A1.5 1.5 0 0 0 4.5 6v8A1.5 1.5 0 0 0 6 15.5h2.5"/></svg><svg class="copy-cta__done" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span></button>
+      <button class="icon-btn menu-toggle" type="button" aria-expanded="false" aria-controls="gg-mobile-menu" aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu" data-gg-menu-toggle><svg class="icon-menu" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 8h16M4 16h16"/></svg><svg class="icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu" id="gg-mobile-menu" data-gg-mobile-menu inert>
+  <nav aria-label="Main">
+    <ul><li><a class="mobile-menu__link" href="/directory/">Directory</a></li><li><a class="mobile-menu__link" href="/verify/">Verify a contractor</a></li><li><a class="mobile-menu__link" href="/method/">Method</a></li><li><a class="mobile-menu__link" href="/pricing/">Pricing</a></li><li><a class="mobile-menu__link" href="/connector/" aria-current="page">Connect your AI</a></li><li><a class="mobile-menu__link" href="/scanner/">Local scanner</a></li><li><a class="mobile-menu__link" href="/press/">Press kit</a></li></ul>
+  </nav>
+  <div class="mobile-menu__actions">
+    <button class="btn btn--primary copy-cta btn--block" type="button" data-gg-copy-prompt aria-describedby="gg-copy-prompt-desc"><span data-copy-label>Get your score</span><span class="copy-cta__icons" aria-hidden="true"><svg class="copy-cta__copy" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="8.5" y="8.5" width="11" height="11" rx="2.5"/><path d="M15.5 8.5V6a1.5 1.5 0 0 0-1.5-1.5H6A1.5 1.5 0 0 0 4.5 6v8A1.5 1.5 0 0 0 6 15.5h2.5"/></svg><svg class="copy-cta__done" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span></button>
+    <a class="btn btn--secondary btn--block" href="/sign-in/" data-gg-account data-href-account="/account/" data-label-account="Account">Sign in</a>
+    <a class="btn btn--secondary btn--block" href="/fr/connecteur/" hreflang="fr" lang="fr" data-gg-lang-switch>Français</a>
+  </div>
+</div>
+<p id="gg-copy-prompt-desc" hidden>Copies a prompt for your AI agent</p>
+<div class="sheet">
+    <main id="main" class="page cn" tabindex="-1">
+      <section class="cn-hero container">
+        <p class="eyebrow reveal">MCP connector</p>
+        <h1 class="display cn-hero__title reveal">Ask <span class="inline-artifact"><span class="artifact-cycle" style="--n:10" data-gg-cycle role="img" aria-label="Claude Code, OpenAI Codex, Cursor, Gemini CLI, GitHub Copilot, Windsurf, Kimi, Antigravity, OpenCode, ChatGPT"><span class="artifact-cycle__item is-active" style="--i:0"><span class="artifact artifact--provider" data-provider="claude-code" data-tool="claude-code" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/tile/claude-code.webp"><img class="artifact__img" src="/icons/ai/tile/claude-code.png" width="68" height="68" alt="" decoding="async" fetchpriority="high" draggable="false"></picture></span></span><span class="artifact-cycle__item" style="--i:1"><span class="artifact artifact--provider" data-provider="codex" data-tool="codex" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/tile/codex.webp"><img class="artifact__img" src="/icons/ai/tile/codex.png" width="68" height="68" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-cycle__item" style="--i:2"><span class="artifact artifact--provider" data-provider="cursor" data-tool="cursor" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/tile/cursor.webp"><img class="artifact__img" src="/icons/ai/tile/cursor.png" width="68" height="68" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-cycle__item" style="--i:3"><span class="artifact artifact--provider" data-provider="gemini-cli" data-tool="gemini-cli" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/tile/gemini-cli.webp"><img class="artifact__img" src="/icons/ai/tile/gemini-cli.png" width="68" height="68" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-cycle__item" style="--i:4"><span class="artifact artifact--provider" data-provider="copilot" data-tool="copilot" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/tile/copilot.webp"><img class="artifact__img" src="/icons/ai/tile/copilot.png" width="68" height="68" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-cycle__item" style="--i:5"><span class="artifact artifact--provider" data-provider="windsurf" data-tool="windsurf" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/tile/windsurf.webp"><img class="artifact__img" src="/icons/ai/tile/windsurf.png" width="68" height="68" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-cycle__item" style="--i:6"><span class="artifact artifact--provider" data-provider="kimi" data-tool="kimi" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/tile/kimi.webp"><img class="artifact__img" src="/icons/ai/tile/kimi.png" width="68" height="68" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-cycle__item" style="--i:7"><span class="artifact artifact--provider" data-provider="antigravity" data-tool="antigravity" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/tile/antigravity.webp"><img class="artifact__img" src="/icons/ai/tile/antigravity.png" width="68" height="68" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-cycle__item" style="--i:8"><span class="artifact artifact--provider" data-provider="opencode" data-tool="opencode" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/tile/opencode.webp"><img class="artifact__img" src="/icons/ai/tile/opencode.png" width="68" height="68" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-cycle__item" style="--i:9"><span class="artifact artifact--provider" data-provider="chatgpt" data-tool="chatgpt" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><img class="artifact__img" src="/icons/ai/tile/chatgpt.png" width="68" height="68" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span></span></span> for your verified score.</h1>
+        <p class="lead cn-hero__lead reveal">One URL works in every assistant that speaks MCP. Paste it, sign in once in your browser, then ask.</p>
+        <div class="cn-url reveal" data-cn-url>
+          <span class="cn-url__label">MCP server URL</span>
+          <span class="cn-url__slot" data-cn-url-slot></span>
+        </div>
+        <div class="actions reveal">
+          <a class="btn btn--primary" href="#setup">Pick your assistant</a>
+          <a class="btn btn--secondary" href="#sign-in">How sign-in works <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </section>
+
+      <section class="container cn-demo" aria-label="Illustration: a Claude Code session asks GenGen.dev for the verified score and gets it from the gengen_get_status tool.">
+        <div class="dk-stage cn-demo__stage reveal" data-cn-term></div>
+      </section>
+
+      <section class="section main-col cn-setup" id="setup" aria-labelledby="setup-title">
+        <div class="dk-head dk-head--center">
+          <p class="eyebrow">Setup</p>
+          <h2 class="heading" id="setup-title">Pick your assistant</h2>
+          <p>Each tab has the exact steps and the config to paste. The link to a tab can be shared.</p>
+        </div>
+        <div data-gg-root class="cn-setup__root">
+          <div class="cn-skeleton" aria-hidden="true"><span class="skeleton"></span><span class="skeleton"></span><span class="skeleton"></span></div>
+        </div>
+      </section>
+
+      <section class="section main-col cn-auth" id="sign-in" aria-labelledby="auth-title">
+        <div class="dk-head">
+          <p class="eyebrow">Sign-in</p>
+          <h2 class="heading" id="auth-title">Your password never reaches your assistant</h2>
+          <p>The connector uses OAuth 2.1, the standard for MCP. Your assistant receives a short-lived key, scoped to what you approved.</p>
+        </div>
+        <ol class="cn-flow" data-reveal-stagger>
+          <li class="cn-flow__step"><span class="cn-flow__n">1</span><h3 class="card-title">Add the URL</h3><p>Your assistant finds the GenGen.dev sign-in by itself. No key to paste.</p></li>
+          <li class="cn-flow__step"><span class="cn-flow__n">2</span><h3 class="card-title">Sign in on GenGen.dev</h3><p>Your browser opens our page. Sign in with GitHub or Google, the same account as on the site.</p></li>
+          <li class="cn-flow__step"><span class="cn-flow__n">3</span><h3 class="card-title">Approve what it can do</h3><p>You see the assistant&#39;s name and two permissions: read your results, and publish your profile when you say so.</p>
+            <ul class="cn-scopes">
+              <li><code>proofs:read</code><span>Read your status, score and latest verified run.</span></li>
+              <li><code>profile:publish</code><span>Publish your verified profile, only after you confirm in the chat.</span></li>
+            </ul>
+          </li>
+          <li class="cn-flow__step"><span class="cn-flow__n">4</span><h3 class="card-title">Revoke any time</h3><p>Keys last 15 minutes and renew quietly. Remove the app in your account and it stops at once.</p></li>
+        </ol>
+        <div class="cn-token reveal">
+          <div>
+            <h3 class="feature-label">Client without OAuth?</h3>
+            <p>Create a personal token (ggc_…) in your account and send it as an Authorization: Bearer header.</p>
+          </div>
+          <a class="btn btn--secondary btn--sm" href="/account/">Open my account <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </section>
+
+      <section class="section main-col cn-tools" aria-labelledby="tools-title">
+        <div class="dk-head dk-head--center">
+          <p class="eyebrow">What it can do</p>
+          <h2 class="heading" id="tools-title">Four tools, nothing hidden</h2>
+          <p>Your assistant picks the right one when you ask. You can read exactly what each one does.</p>
+        </div>
+        <ul class="cn-tools__list" data-reveal-stagger>
+          <li class="cn-tool"><div class="cn-tool__head"><code class="cn-tool__name">gengen_verify_vendor</code><span class="badge badge--outline">No sign-in</span></div><p>Looks up a person or a company in the public directory, by name, number or code. Only profiles their owners published.</p></li>
+          <li class="cn-tool"><div class="cn-tool__head"><code class="cn-tool__name">gengen_get_status</code><span class="badge">Read</span></div><p>Your profile, your latest verified run, your score by family and whether your profile is public.</p></li>
+          <li class="cn-tool"><div class="cn-tool__head"><code class="cn-tool__name">gengen_start_proof_audit</code><span class="badge">Read</span></div><p>Reuses your verified run if it is under 30 days old. Otherwise it gives you the link to run a new evaluation on the site.</p></li>
+          <li class="cn-tool"><div class="cn-tool__head"><code class="cn-tool__name">gengen_confirm_publication</code><span class="badge badge--brand">Publish</span></div><p>Publishes your verified profile, only when you explicitly confirm. It never takes a payment.</p></li>
+        </ul>
+      </section>
+
+      <section class="section copy-col cn-faq" aria-labelledby="faq-title">
+        <h2 class="heading cn-faq__title" id="faq-title">Questions</h2>
+        <div class="accordion-list" data-cn-faq></div>
+      </section>
+
+      <section class="closing">
+        <div class="artifact-field" aria-hidden="true"><div class="artifact-field__lane artifact-field__lane--left"><div class="artifact-field__track"><span class="artifact-field__item" style="--o:0px"><span class="artifact artifact--provider artifact--xl" data-provider="claude-code" data-tool="claude-code" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/tile/claude-code.webp"><img class="artifact__img" src="/icons/ai/tile/claude-code.png" width="80" height="80" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-field__item" style="--o:37px"><span class="artifact artifact--provider artifact--xl" data-provider="cursor" data-tool="cursor" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/tile/cursor.webp"><img class="artifact__img" src="/icons/ai/tile/cursor.png" width="80" height="80" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-field__item" style="--o:14px"><span class="artifact artifact--provider artifact--xl" data-provider="gemini-cli" data-tool="gemini-cli" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/tile/gemini-cli.webp"><img class="artifact__img" src="/icons/ai/tile/gemini-cli.png" width="80" height="80" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-field__item" style="--o:51px"><span class="artifact artifact--provider artifact--xl" data-provider="windsurf" data-tool="windsurf" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/tile/windsurf.webp"><img class="artifact__img" src="/icons/ai/tile/windsurf.png" width="80" height="80" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-field__item" style="--o:28px"><span class="artifact artifact--provider artifact--xl" data-provider="claude-code" data-tool="claude-code" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/tile/claude-code.webp"><img class="artifact__img" src="/icons/ai/tile/claude-code.png" width="80" height="80" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-field__item" style="--o:5px"><span class="artifact artifact--provider artifact--xl" data-provider="cursor" data-tool="cursor" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/tile/cursor.webp"><img class="artifact__img" src="/icons/ai/tile/cursor.png" width="80" height="80" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-field__item" style="--o:42px"><span class="artifact artifact--provider artifact--xl" data-provider="gemini-cli" data-tool="gemini-cli" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/tile/gemini-cli.webp"><img class="artifact__img" src="/icons/ai/tile/gemini-cli.png" width="80" height="80" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-field__item" style="--o:19px"><span class="artifact artifact--provider artifact--xl" data-provider="windsurf" data-tool="windsurf" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/tile/windsurf.webp"><img class="artifact__img" src="/icons/ai/tile/windsurf.png" width="80" height="80" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span></div></div><div class="artifact-field__lane artifact-field__lane--right"><div class="artifact-field__track"><span class="artifact-field__item" style="--o:0px"><span class="artifact artifact--provider artifact--xl" data-provider="codex" data-tool="codex" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/tile/codex.webp"><img class="artifact__img" src="/icons/ai/tile/codex.png" width="80" height="80" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-field__item" style="--o:37px"><span class="artifact artifact--provider artifact--xl" data-provider="copilot" data-tool="copilot" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/tile/copilot.webp"><img class="artifact__img" src="/icons/ai/tile/copilot.png" width="80" height="80" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-field__item" style="--o:14px"><span class="artifact artifact--provider artifact--xl" data-provider="kimi" data-tool="kimi" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/tile/kimi.webp"><img class="artifact__img" src="/icons/ai/tile/kimi.png" width="80" height="80" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-field__item" style="--o:51px"><span class="artifact artifact--provider artifact--xl" data-provider="antigravity" data-tool="antigravity" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/tile/antigravity.webp"><img class="artifact__img" src="/icons/ai/tile/antigravity.png" width="80" height="80" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-field__item" style="--o:28px"><span class="artifact artifact--provider artifact--xl" data-provider="codex" data-tool="codex" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/tile/codex.webp"><img class="artifact__img" src="/icons/ai/tile/codex.png" width="80" height="80" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-field__item" style="--o:5px"><span class="artifact artifact--provider artifact--xl" data-provider="copilot" data-tool="copilot" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/tile/copilot.webp"><img class="artifact__img" src="/icons/ai/tile/copilot.png" width="80" height="80" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-field__item" style="--o:42px"><span class="artifact artifact--provider artifact--xl" data-provider="kimi" data-tool="kimi" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/tile/kimi.webp"><img class="artifact__img" src="/icons/ai/tile/kimi.png" width="80" height="80" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span><span class="artifact-field__item" style="--o:19px"><span class="artifact artifact--provider artifact--xl" data-provider="antigravity" data-tool="antigravity" aria-hidden="true"><picture class="ai-icon-pic" aria-hidden="true"><source type="image/webp" srcset="/icons/ai/tile/antigravity.webp"><img class="artifact__img" src="/icons/ai/tile/antigravity.png" width="80" height="80" alt="" decoding="async" loading="lazy" draggable="false"></picture></span></span></div></div></div>
+        <h2 class="closing-title">Paste one URL. Ask one question.</h2>
+        <p class="lead">No account yet? Start your evaluation on the site, then come back to your assistant.</p>
+        <div class="actions">
+          <a class="btn btn--primary" href="/sign-in/">Start my evaluation</a>
+          <a class="btn btn--secondary" href="/method/">Read the method <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </section>
+    </main>
+    </div>
+<footer class="site-footer">
+  <div class="container">
+    <div class="signal-wave" aria-hidden="true"></div>
+    <div class="site-footer__grid">
+      <div class="site-footer__about">
+        <a class="brand" href="/" aria-label="GenGen.dev home"><svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+  <rect width="32" height="32" rx="9" fill="var(--mark-bg)"/>
+  <path d="M16 7.5a8.5 8.5 0 1 1-8.1 5.9" fill="none" stroke="var(--mark-fg)" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="16" cy="16" r="3.2" fill="var(--mark-fg)"/>
+</svg><span class="brand__name" aria-hidden="true">GenGen<span class="brand__tld">.dev</span></span></a>
+        <p>Your real AI level, scored from proof anyone can check. No questionnaire, no self-assessment.</p>
+      </div>
+      <div class="site-footer__col"><h2>Product</h2><ul><li><a href="/directory/">Directory</a></li><li><a href="/verify/">Verify a contractor</a></li><li><a href="/pricing/">Pricing</a></li></ul></div>
+      <div class="site-footer__col"><h2>Resources</h2><ul><li><a href="/method/">Method</a></li><li><a href="/connector/">Connect your AI</a></li><li><a href="/scanner/">Local scanner</a></li><li><a href="/press/">Press kit</a></li></ul></div>
+      <div class="site-footer__col"><h2>Legal</h2><ul><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li><li><a href="/legal/">Legal notice</a></li><li><a href="/support/">Support</a></li></ul></div>
+      <div class="site-footer__col"><h2>Language</h2><ul><li><a href="/fr/connecteur/" hreflang="fr" lang="fr" data-gg-lang-switch>Français</a></li><li><span aria-current="true">English</span></li></ul></div>
+    </div>
+    <div class="site-footer__bottom">
+      <span>© 2026 GenGen.dev</span>
+      <span>Deterministic score. No AI in the maths.</span>
+    </div>
+  </div>
+  <div class="footer-wordmark" aria-hidden="true"><svg viewBox="0 0 1000 250" preserveAspectRatio="xMidYMin meet" focusable="false"><text x="500" y="236" text-anchor="middle" textLength="980" lengthAdjust="spacingAndGlyphs">GenGen</text></svg></div>
+</footer>
+<div class="toast-region" data-gg-toasts role="status" aria-live="polite" aria-relevant="additions"></div>
+  </body>
+</html>

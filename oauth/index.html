@@ -1,0 +1,74 @@
+<!doctype html>
+<!--
+  GenGen.dev — OAuth consent page of the MCP connector (self-contained static page).
+  Opened by mcp-auth at `<site>/oauth/?request=<id>&lang=en|fr` (English when lang is absent); without `request` it shows
+  the "Applications connectées" list. Works from any base path (all links are relative).
+  Config: edit the JSON block #gg-oauth-config below at deploy time (see README.md here).
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="referrer" content="no-referrer">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#fbfbfa">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#121212">
+    <title>Authorise an app · GenGen.dev</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23141414'/%3E%3Cpath d='M21 11.5a6.5 6.5 0 1 0 .5 7.5H16' fill='none' stroke='%23f4f4f2' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+    <script>(function(){try{var t=localStorage.getItem("gg-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}try{var l=new URLSearchParams(location.search).get("lang");if(l==="fr")document.documentElement.lang="fr"}catch(e){}})();</script>
+    <link rel="stylesheet" href="./consent.css">
+    <script type="application/json" id="gg-oauth-config">
+      {
+        "supabaseUrl": "https://beiwzzofghpfcvvreapi.supabase.co",
+        "supabaseAnonKey": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJlaXd6em9mZ2hwZmN2dnJlYXBpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU4NzI2MjksImV4cCI6MjExMTQ0ODYyOX0.jIAi6j8Y185kl3NAzuSDxn92P50bqU7t-52oaeUHdEQ",
+        "issuer": "https://beiwzzofghpfcvvreapi.supabase.co/functions/v1/mcp-auth",
+        "links": {
+          "en": {
+            "home": "../",
+            "connector": "../connector/"
+          },
+          "fr": {
+            "home": "../fr/",
+            "connector": "../fr/connecteur/"
+          }
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="demo-banner" role="note" data-gg-demo-banner hidden></div>
+    <header class="oa-header">
+      <div class="oa-header__bar">
+        <a class="oa-brand" href="../" data-gg-home>
+          <span class="oa-brand__mark" aria-hidden="true"><svg viewBox="0 0 32 32" focusable="false"><path d="M21 11.5a6.5 6.5 0 1 0 .5 7.5H16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg></span>
+          <span class="oa-brand__name">GenGen<span class="oa-brand__tld">.dev</span></span>
+        </a>
+        <div class="oa-header__tools">
+          <a class="oa-link oa-lang" href="?lang=fr" data-gg-lang hreflang="fr" lang="fr">Français</a>
+          <button class="oa-icon-btn" type="button" data-gg-theme aria-label="Theme: automatic">
+            <svg class="i-auto" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17a8.5 8.5 0 0 0 0-17Z" fill="currentColor"/></svg>
+            <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg>
+            <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+    <main id="main" class="oa-main" tabindex="-1">
+      <div class="oa-shell" id="gg-oauth-root" aria-live="polite" aria-busy="true">
+        <div class="oa-card oa-card--loading">
+          <span class="skeleton skeleton--title"></span>
+          <span class="skeleton"></span>
+          <span class="skeleton skeleton--short"></span>
+        </div>
+      </div>
+      <p class="visually-hidden" role="status" aria-live="polite" data-gg-status></p>
+    </main>
+    <noscript><p class="oa-noscript">JavaScript is required to authorise an app. / JavaScript est nécessaire pour autoriser une application.</p></noscript>
+    <script type="module">
+      import { boot } from "./consent.js";
+      boot();
+    </script>
+  </body>
+</html>
