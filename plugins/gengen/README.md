@@ -1,6 +1,8 @@
-# GenGenAI.org plugin for Claude Code
+# AI Certificate by GenGenAI plugin for Claude Code
 
-Run your GenGenAI.org evaluation from Claude Code, read your **verified GenGenAI.org score** and check whether a contractor has a **verified profile**, without leaving Claude Code. GenGenAI.org is an evaluation by verifiable proofs: the score is deterministic, computed from objective proofs, with no questionnaire and no AI in the scoring.
+*Private evidence-based evaluation, not an official certification.*
+
+Run your GenGenAI.org evaluation from Claude Code, read your **verified GenGenAI.org score** and check whether a contractor has a **verified profile**, without leaving Claude Code. Your own agent analyses how you work with AI on this machine with a monthly rubric; the server computes the score with fixed, deterministic weights, with no questionnaire and no AI in the scoring.
 
 ## Install
 
@@ -29,16 +31,18 @@ Then run `/mcp`, select **gengen**, choose **Authenticate**, sign in with GitHub
 
 | Command | What it does |
 |---|---|
-| `/gengen:evaluate` | Runs your evaluation (free, result locked for 30 days): Claude follows the GenGenAI.org brief locally and read-only, shows you a summary, and sends only counts and public pointers after your OK. |
+| `/gengen:evaluate` | Runs your evaluation (free, one per calendar month): Claude gets the monthly rubric, analyses your local AI session logs read-only, shows you a summary, and sends only an anonymised report (levels, rubric scores, counts) after your OK. |
 | `/gengen:score` | Your verified score, families, publication state and next step. `/gengen:score fr` answers in French. |
 | `/gengen:verify <name>` | Looks up a name, profile slug, badge `#0001` or number `GG-2026-0001` in the public directory. |
 
 You can also just ask, for example "is Ada Lovelace on GenGenAI.org?": the `gengen:guide` skill tells Claude when to use the tools.
 
-Payment happens only on https://gengenai.org, never inside the plugin. The evaluation sends only counts and public pointers, never code, file contents or secrets. Revoke access any time from https://gengenai.org/account/.
+Payment happens only on https://gengenai.org, never inside the plugin. The evaluation sends only an anonymised report, never raw logs, prompts, code, file contents or secrets. Revoke access any time from https://gengenai.org/account/.
 
 The plugin files are under the MIT license (see `LICENSE`); the GenGenAI.org service itself is governed by https://gengenai.org/terms/.
 
 ## En français
 
-Lisez votre **score vérifié GenGenAI.org** et vérifiez le **profil vérifié** d'un prestataire depuis Claude Code. Installation : `claude plugin install gengen --marketplace Connected-Mate/gengen-site` dans un terminal (ou les commandes `/plugin` ci-dessus), puis `/mcp` > gengen > Authenticate (connexion GitHub ou Google). Commandes : `/gengen:evaluate` (lance votre évaluation, gratuite, résultat figé 30 jours ; Claude suit la consigne GenGenAI.org en local et en lecture seule et n'envoie que des comptes et des liens publics après votre accord), `/gengen:score` (votre score, `/gengen:score fr` pour une réponse en français) et `/gengen:verify <nom>` (recherche dans l'annuaire public). Le paiement se fait uniquement sur https://gengenai.org/fr/.
+*Évaluation privée par preuves, non officielle.*
+
+Lisez votre **score vérifié GenGenAI.org** et vérifiez le **profil vérifié** d'un prestataire depuis Claude Code. Installation : `claude plugin install gengen --marketplace Connected-Mate/gengen-site` dans un terminal (ou les commandes `/plugin` ci-dessus), puis `/mcp` > gengen > Authenticate (connexion GitHub ou Google). Commandes : `/gengen:evaluate` (lance votre évaluation, gratuite, une par mois civil ; Claude analyse en local et en lecture seule vos journaux de session d'IA et n'envoie qu'un rapport anonymisé après votre accord), `/gengen:score` (votre score, `/gengen:score fr` pour une réponse en français) et `/gengen:verify <nom>` (recherche dans l'annuaire public). Le paiement se fait uniquement sur https://gengenai.org/fr/.

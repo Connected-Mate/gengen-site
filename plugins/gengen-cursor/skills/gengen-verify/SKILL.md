@@ -1,6 +1,6 @@
 ---
 name: gengen-verify
-description: Check whether a contractor or candidate has a published verified GenGenAI.org profile.
+description: Check whether a contractor or candidate has a published verified AI Certificate by GenGenAI profile (GenGenAI.org directory).
 disable-model-invocation: true
 ---
 
@@ -14,4 +14,4 @@ Look up the text the user typed after `/gengen-verify` (or the name they asked a
 6. If `found` is true, list each entry of `matches`, exactly as returned: `fullName` (with `roleTitle` and `employer` when present), verified GenGenAI.org `score` and `tier`, `officialBadge` and verification number `certificateCode`, `verifiedAt` and `expiresAt` dates, the AI tools in `providers`, the code hosts in `platforms`, any `verifiedClients`, and the `publicUrl` link. If `expiresAt` is in the past, say the verified profile has expired.
 7. If `found` is false, say: no published verified GenGenAI.org profile matches this query. Add that this says nothing about the person's skills: they may not have published a profile. Give the `directoryUrl` link. Never speculate.
 
-Answer in the language the user writes in (English by default). Never use the words "certification" or "certified".
+Answer in the language the user writes in (English by default). Never say "certified"; the word appears only in the product name and its disclaimer.

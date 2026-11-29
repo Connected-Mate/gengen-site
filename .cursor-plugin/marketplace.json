@@ -4,13 +4,13 @@
     "name": "Connected Mate"
   },
   "metadata": {
-    "description": "GenGenAI.org: verified AI-usage profiles, from your AI assistant."
+    "description": "AI Certificate by GenGenAI: verified AI coding profiles, from your AI assistant. Private evidence-based evaluation, not an official certification."
   },
   "plugins": [
     {
       "name": "gengen",
       "source": "plugins/gengen-cursor",
-      "description": "Read your verified GenGenAI.org score and check a contractor's verified profile. Evaluation by verifiable proofs, deterministic score.",
+      "description": "Your agent analyses how you work with AI and gets your verified score; check a contractor's verified profile. Private evidence-based evaluation, not an official certification.",
       "category": "productivity",
       "homepage": "https://gengenai.org/connector/"
     }

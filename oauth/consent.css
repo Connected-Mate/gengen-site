@@ -960,3 +960,29 @@ a {
 .oa-state .oa-text {
   max-width: 34rem;
 }
+
+/* ---------- Product disclaimer (always under the card) ---------- */
+.oa-disclaimer {
+  max-width: 30rem;
+  margin: var(--s-16) auto 0;
+  text-align: center;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  color: var(--ink-2);
+}
+.oa-brand__name {
+  white-space: nowrap;
+  min-width: 0;
+}
+/* Narrow screens: "by GenGenAI" goes under "AI Certificate" so the header never scrolls sideways. */
+@media (max-width: 30rem) {
+  .oa-brand__name {
+    display: grid;
+    line-height: 1.1;
+    font-size: 1rem;
+  }
+  .oa-brand__tld {
+    font-size: 0.75rem;
+    font-weight: var(--w-strong);
+  }
+}

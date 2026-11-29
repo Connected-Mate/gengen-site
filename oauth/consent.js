@@ -11,6 +11,8 @@
  * Every untrusted string (client name, host, login) is written with textContent, never HTML.
  */
 
+/** Product name shown in titles and the wordmark (always with the disclaimer line). */
+export const PRODUCT_NAME = "AI Certificate by GenGenAI";
 export const SUPABASE_ESM_URL = "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.0/+esm";
 export const AUTH_STORAGE_KEY = "gengen-auth";
 const DEFAULTS = {
@@ -36,7 +38,8 @@ export const STRINGS = {
     themeSystem: "Thème : automatique",
     themeLight: "Thème : clair",
     themeDark: "Thème : sombre",
-    home: "GenGenAI.org, accueil",
+    home: "AI Certificate by GenGenAI, accueil",
+    disclaimer: "Évaluation privée par preuves, non officielle.",
     titleConsent: "Autoriser une application",
     titleGrants: "Applications connectées",
     demoBanner: "Mode démo",
@@ -112,7 +115,7 @@ export const STRINGS = {
       "proofs:read": { title: "Lire vos évaluations", text: "Voir votre score et les résultats de votre évaluation." },
       "evidence:submit": {
         title: "Envoyer les preuves collectées par votre agent",
-        text: "Votre agent de code envoie des compteurs et des liens publics (dépôts, commits) pour votre évaluation — jamais votre code ni vos données personnelles.",
+        text: "Votre agent de code envoie une analyse anonymisée de votre façon de travailler avec l’IA (niveaux, scores de grille, compteurs) — jamais votre code, vos journaux ni vos données personnelles.",
       },
       "profile:publish": { title: "Publier votre profil vérifié", text: "Publier votre profil vérifié GenGenAI.org, uniquement quand vous le confirmez." },
     },
@@ -142,7 +145,8 @@ export const STRINGS = {
     themeSystem: "Theme: automatic",
     themeLight: "Theme: light",
     themeDark: "Theme: dark",
-    home: "GenGenAI.org, home",
+    home: "AI Certificate by GenGenAI, home",
+    disclaimer: "Private evidence-based evaluation, not an official certification.",
     titleConsent: "Authorise an app",
     titleGrants: "Connected apps",
     demoBanner: "Demo mode",
@@ -218,7 +222,7 @@ export const STRINGS = {
       "proofs:read": { title: "Read your evaluations", text: "See your score and evaluation results." },
       "evidence:submit": {
         title: "Submit evidence collected by your agent",
-        text: "Your coding agent sends counts and public links (repo URLs, commit SHAs) for your evaluation — never your code or personal data.",
+        text: "Your coding agent sends an anonymised analysis of how you work with AI (levels, rubric scores, counts) — never your code, logs or personal data.",
       },
       "profile:publish": { title: "Publish your verified profile", text: "Publish your GenGenAI.org verified profile, only when you confirm it." },
     },
@@ -612,7 +616,9 @@ export class ConsentApp {
   applyChrome() {
     const { doc, s } = this;
     doc.documentElement.lang = this.locale;
-    doc.title = `${this.mode === "consent" ? s.titleConsent : s.titleGrants} · GenGenAI.org`;
+    doc.title = `${this.mode === "consent" ? s.titleConsent : s.titleGrants} · ${PRODUCT_NAME}`;
+    const disclaimer = doc.querySelector("[data-gg-disclaimer]");
+    if (disclaimer) disclaimer.textContent = s.disclaimer;
     const skip = doc.querySelector(".skip-link");
     if (skip) skip.textContent = s.skip;
     const home = doc.querySelector("[data-gg-home]");

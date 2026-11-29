@@ -1,0 +1,7 @@
+import{M as e,N as t,f as n,l as r,s as i}from"./main-C7Bh3b8g.js";var a={cline:{fr:`Cline`,en:`Cline`},aider:{fr:`Aider`,en:`Aider`},other:{fr:`Autre outil`,en:`Other tool`}};function o(n){let r=`Explorateur`;for(let i of e){let e=t[i].minScore;e!==null&&n>=e&&(r=i)}return r}function s(e,t){let n=r(e);return n?n.label:a[e]?.[t]??e.replace(/[_-]+/g,` `).replace(/^./,e=>e.toUpperCase())}function c(e,t,a){return r(e)?i(e,{size:t,cls:`tl-row__img`}):`<span class="tl-row__mono" style="--size:${t}px" aria-hidden="true">${n(s(e,a).charAt(0).toUpperCase())}</span>`}function l(e,r){let i=r.iconSize??(r.compact?28:40),a=e.map((e,a)=>{let l=Math.max(0,Math.min(100,Math.round(e.level))),u=t[o(l)],d=s(e.tool,r.locale),f=!r.compact&&r.features?(e.features??[]).map(e=>r.features[e]).filter(e=>!!e).map(e=>`<span class="tl-chip">${n(e)}</span>`).join(``):``;return`<li class="tl-row" data-tier="${u.id}" style="--v:${l}%;--i:${a}">
+  <span class="tl-row__icon">${c(e.tool,i,r.locale)}</span>
+  <span class="tl-row__name">${n(d)}<span class="tl-row__tier">${n(u[r.locale])}</span></span>
+  <span class="tl-row__meter" aria-hidden="true"><span></span></span>
+  <span class="tl-row__score tabular"><span aria-hidden="true"><strong>${l}</strong>/100</span><span class="visually-hidden">${n(r.outOf(l))}</span></span>
+  ${f?`<span class="tl-row__chips">${f}</span>`:``}
+</li>`}).join(``),l=r.decorative?` aria-hidden="true"`:` aria-label="${n(r.label)}"`;return`<ul class="tl${r.compact?` tl--compact`:``}" role="list"${l}>${a}</ul>`}export{l as t};
