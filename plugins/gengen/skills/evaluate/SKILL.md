@@ -1,11 +1,11 @@
 ---
 name: evaluate
-description: Run my GenGen.dev evaluation by verifiable proofs from this coding agent (free, result locked for 30 days).
+description: Run my GenGenAI.org evaluation by verifiable proofs from this coding agent (free, result locked for 30 days).
 argument-hint: "[fr|en]"
 disable-model-invocation: true
 ---
 
-Run the user's GenGen.dev evaluation. Load the `guide` skill rules first and follow them.
+Run the user's GenGenAI.org evaluation. Load the `guide` skill rules first and follow them.
 
 1. Tell the user: the evaluation is free, its result is final and locked for 30 days, and if they publish, their profile shows the latest result. Ask whether to continue; stop if they say no.
 2. Call `gengen_get_evaluation_brief` (no arguments).

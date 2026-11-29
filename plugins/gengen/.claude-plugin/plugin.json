@@ -1,20 +1,20 @@
 {
   "name": "gengen",
-  "displayName": "GenGen.dev",
-  "version": "1.1.0",
-  "description": "Read your verified GenGen.dev score and check a contractor's verified profile, from Claude Code. Evaluation by verifiable proofs, deterministic score, no questionnaire.",
+  "displayName": "GenGenAI.org",
+  "version": "1.2.0",
+  "description": "Read your verified GenGenAI.org score and check a contractor's verified profile, from Claude Code. Evaluation by verifiable proofs, deterministic score, no questionnaire.",
   "author": {
     "name": "Connected Mate",
     "url": "https://gengenai.org"
   },
   "homepage": "https://gengenai.org/connector/",
-  "icon": "./.claude-plugin/icon.png",
+  "icon": "./icon.png",
   "documentationUrl": "https://gengenai.org/connector/",
   "supportUrl": "https://gengenai.org/support/",
   "privacyPolicyUrl": "https://gengenai.org/privacy/",
   "termsOfServiceUrl": "https://gengenai.org/terms/",
   "repository": "https://github.com/Connected-Mate/gengen-site",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "keywords": [
     "gengen",
     "ai-usage",

@@ -1,0 +1,18 @@
+{
+  "name": "gengen",
+  "owner": {
+    "name": "Connected Mate"
+  },
+  "metadata": {
+    "description": "GenGenAI.org: verified AI-usage profiles, from your AI assistant."
+  },
+  "plugins": [
+    {
+      "name": "gengen",
+      "source": "plugins/gengen-cursor",
+      "description": "Read your verified GenGenAI.org score and check a contractor's verified profile. Evaluation by verifiable proofs, deterministic score.",
+      "category": "productivity",
+      "homepage": "https://gengenai.org/connector/"
+    }
+  ]
+}

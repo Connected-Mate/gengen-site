@@ -28,7 +28,7 @@ const TIMEOUT_MS = 20000;
 // Strings
 // ---------------------------------------------------------------------------
 
-const STRINGS = {
+export const STRINGS = {
   fr: {
     skip: "Aller au contenu",
     langOther: "English",
@@ -94,6 +94,8 @@ const STRINGS = {
     revokeConfirmText: "Elle ne pourra plus lire vos évaluations ni agir pour vous. Pour la reconnecter, il faudra l'autoriser à nouveau.",
     cancel: "Annuler",
     revoked: "Accès de {name} révoqué.",
+    privateRepos: "Connecter des dépôts privés",
+    privateReposHint: "Laissez GenGenAI.org vérifier votre travail dans des dépôts privés, en lecture seule, sans lire votre code.",
     emptyTitle: "Aucune application connectée",
     emptyText: "Pour connecter Claude, ChatGPT ou Cursor, ajoutez le connecteur GenGenAI.org dans votre assistant.",
     emptyLink: "Voir comment connecter",
@@ -198,6 +200,8 @@ const STRINGS = {
     revokeConfirmText: "It will no longer read your evaluations or act for you. To reconnect it, you will need to allow it again.",
     cancel: "Cancel",
     revoked: "Access for {name} revoked.",
+    privateRepos: "Connect private repositories",
+    privateReposHint: "Let GenGenAI.org verify your work in private repositories, read-only, without reading your code.",
     emptyTitle: "No connected apps",
     emptyText: "To connect Claude, ChatGPT or Cursor, add the GenGenAI.org connector in your assistant.",
     emptyLink: "See how to connect",
@@ -255,12 +259,12 @@ const FINAL_CODES = new Set(["request_not_found", "request_expired", "request_al
 const SIGNIN_CODES = new Set(["session_invalid", "identity_required"]);
 /** Sign-in providers accepted by mcp-auth (contract SIGN_IN_PROVIDERS). */
 export const SIGN_IN_PROVIDERS = /** @type {const} */ (["github", "google"]);
-const PROVIDER_INFO = {
+export const PROVIDER_INFO = {
   github: { label: "GitHub", logoutUrl: "https://github.com/logout", logoutHost: "github.com" },
   google: { label: "Google", logoutUrl: "https://accounts.google.com/Logout", logoutHost: "accounts.google.com" },
 };
 /** Default site links (English-first site: EN at the root, FR under /fr/). Overridable in the config block. */
-const DEFAULT_LINKS = {
+export const DEFAULT_LINKS = {
   en: { home: "../", connector: "../connector/" },
   fr: { home: "../fr/", connector: "../fr/connecteur/" },
 };
@@ -270,7 +274,7 @@ const DEFAULT_LINKS = {
 // ---------------------------------------------------------------------------
 
 /** @param {string} text @param {Record<string, string|number>} [vars] */
-function fill(text, vars) {
+export function fill(text, vars) {
   if (!vars) return text;
   return text.replace(/\{(\w+)\}/g, (m, k) => (Object.prototype.hasOwnProperty.call(vars, k) ? String(vars[k]) : m));
 }
@@ -309,16 +313,21 @@ export function safeRedirect(value) {
 
 /** Reads the JSON config block and fills the defaults. */
 export function readConfig(doc) {
+  return parseConfig(doc.getElementById("gg-oauth-config")?.textContent ?? "");
+}
+
+/** Parses the config JSON text (the #gg-oauth-config block) and fills the defaults. */
+export function parseConfig(text) {
   /** @type {{supabaseUrl?: string, supabaseAnonKey?: string, issuer?: string}} */
   let raw = {};
-  const node = doc.getElementById("gg-oauth-config");
-  if (node?.textContent) {
+  if (text) {
     try {
-      raw = JSON.parse(node.textContent);
+      raw = JSON.parse(text);
     } catch {
       raw = {};
     }
   }
+  if (!raw || typeof raw !== "object") raw = {};
   const str = (v) => (typeof v === "string" ? v.trim() : "");
   const supabaseUrl = (str(raw.supabaseUrl) || DEFAULTS.supabaseUrl).replace(/\/+$/, "");
   const supabaseAnonKey = str(raw.supabaseAnonKey);
@@ -388,7 +397,7 @@ export function safeStorage(win) {
   };
 }
 
-class ConsentError extends Error {
+export class ConsentError extends Error {
   /** @param {string} code @param {{status?: number, retryAfter?: number|null, message?: string, messageEn?: string}} [init] */
   constructor(code, init = {}) {
     super(code);
@@ -399,6 +408,9 @@ class ConsentError extends Error {
     this.serverEn = init.messageEn ?? "";
   }
 }
+
+/** Server codes of other pages (GitHub App linking, method-v21-contract.ts) kept as-is by codeFor. */
+export const EXTRA_KNOWN_CODES = ["github_identity_mismatch", "github_identity_required", "installation_not_owned", "github_app_unavailable"];
 
 /** Maps an HTTP failure to one of our codes (server code wins when we know it). */
 function codeFor(status, serverCode) {
@@ -411,6 +423,7 @@ function codeFor(status, serverCode) {
     "request_already_used",
     "rate_limited",
     "grant_not_found",
+    ...EXTRA_KNOWN_CODES,
   ];
   if (serverCode === "github_required") return "identity_required";
   if (typeof serverCode === "string" && known.includes(serverCode)) return serverCode;
@@ -438,7 +451,7 @@ function retryAfterOf(res) {
 // ---------------------------------------------------------------------------
 
 const SVG_NS = "http://www.w3.org/2000/svg";
-const ICONS = {
+export const ICONS = {
   check: '<path d="m5 12.5 4.5 4.5L19 7.5"/>',
   alert: '<path d="M12 3.5 2.8 19.5h18.4L12 3.5Z"/><path d="M12 10v4M12 17h.01"/>',
   shield: '<path d="M12 3 5 6v5.5c0 4.2 3 7.8 7 9.5 4-1.7 7-5.3 7-9.5V6l-7-3Z"/><path d="m9 12 2.2 2.2L15.5 10"/>',
@@ -447,7 +460,7 @@ const ICONS = {
   inbox: '<path d="M3.5 13.5 6 5h12l2.5 8.5V19H3.5v-5.5Z"/><path d="M3.5 13.5H9a3 3 0 0 0 6 0h5.5"/>',
 };
 /** Original glyphs (not vendor logos), white on the coloured tile. */
-const GLYPHS = {
+export const GLYPHS = {
   claude: '<path d="M12 3.5v17M3.5 12h17M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none"/>',
   chatgpt: '<path d="M12 2.8 20 7.4v9.2L12 21.2 4 16.6V7.4L12 2.8Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" fill="currentColor"/>',
   codex: '<path d="M12 2.8 20 7.4v9.2L12 21.2 4 16.6V7.4L12 2.8Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m8.6 9.6 2.6 2.4-2.6 2.4M12.8 15h3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>',
@@ -460,7 +473,7 @@ const GLYPHS = {
 };
 
 /** @param {Document} doc */
-function makeH(doc) {
+export function makeH(doc) {
   /**
    * @param {string} tag
    * @param {Record<string, any>|null} [attrs]
@@ -485,7 +498,7 @@ function makeH(doc) {
 }
 
 /** Trusted static SVG markup only (from ICONS / GLYPHS constants). */
-function svgIcon(doc, inner, cls = "") {
+export function svgIcon(doc, inner, cls = "") {
   const svg = doc.createElementNS(SVG_NS, "svg");
   svg.setAttribute("viewBox", "0 0 24 24");
   svg.setAttribute("aria-hidden", "true");
@@ -519,7 +532,7 @@ export async function boot(deps = {}) {
   return app;
 }
 
-class ConsentApp {
+export class ConsentApp {
   /** @param {Document} doc @param {any} win @param {Deps} deps */
   constructor(doc, win, deps) {
     this.doc = doc;
@@ -544,6 +557,7 @@ class ConsentApp {
     this.busy = false;
   }
 
+  /** @returns {string} "consent" | "grants" (subclasses add their own) */
   get mode() {
     return this.hasRequestParam ? "consent" : "grants";
   }
@@ -584,6 +598,11 @@ class ConsentApp {
     this.session = session;
     this.provider = this.sessionProvider(session);
     if (!this.provider) return this.renderError(new ConsentError("identity_required"));
+    return this.afterSignIn();
+  }
+
+  /** Signed in with an accepted provider: load this page's main view. @returns {Promise<void>|void} */
+  afterSignIn() {
     if (this.mode === "consent") return this.loadConsent();
     return this.loadGrants();
   }
@@ -1315,6 +1334,12 @@ class ConsentApp {
       account,
       count,
       body,
+      h(
+        "div",
+        { class: "oa-notice oa-private-repos" },
+        h("span", { text: s.privateReposHint }),
+        h("a", { href: `github/?lang=${this.locale}`, "data-gg-private-repos": true }, s.privateRepos, h("span", { "aria-hidden": "true", text: " →" })),
+      ),
       demo ? h("p", { class: "oa-small", id: "oa-demo-note", text: s.demoDisabled }) : null,
     );
     this.show(card);

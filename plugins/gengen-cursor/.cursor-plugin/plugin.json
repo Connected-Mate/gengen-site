@@ -1,0 +1,19 @@
+{
+  "name": "gengen",
+  "description": "Read your verified GenGenAI.org score and check a contractor's verified profile, from Cursor. Evaluation by verifiable proofs, deterministic score, no questionnaire.",
+  "version": "1.2.0",
+  "author": {
+    "name": "Connected Mate"
+  },
+  "homepage": "https://gengenai.org/connector/",
+  "repository": "https://github.com/Connected-Mate/gengen-site",
+  "license": "MIT",
+  "keywords": [
+    "gengen",
+    "ai-usage",
+    "verified-profile",
+    "contractor-check",
+    "mcp"
+  ],
+  "logo": "logo.png"
+}

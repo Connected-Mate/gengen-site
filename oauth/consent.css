@@ -939,3 +939,24 @@ a {
   display: grid;
   gap: var(--s-8);
 }
+
+/* ---------- Private repositories (oauth/github/) ---------- */
+.oa-scopes .oa-gh-item {
+  color: var(--ink);
+  font-size: 1rem;
+}
+.oa-gh-never svg {
+  background: var(--surface-inset);
+  color: var(--ink-2);
+}
+.oa-signin-box {
+  display: grid;
+  gap: var(--s-12);
+}
+.oa-private-repos {
+  gap: var(--s-8);
+}
+.oa-state .oa-lead,
+.oa-state .oa-text {
+  max-width: 34rem;
+}
