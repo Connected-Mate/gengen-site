@@ -2,7 +2,7 @@
 
 *Private evidence-based evaluation, not an official certification.*
 
-Run your GenGenAI.org evaluation from Cursor, read your **verified GenGenAI.org score** and check whether a contractor has a **verified profile**, without leaving the editor. Your own agent analyses how you work with AI on this machine with a monthly rubric; the server computes the score with fixed, deterministic weights, with no questionnaire and no AI in the scoring.
+Run your GenGenAI.org evaluation from Cursor, read your **verified GenGenAI.org score** and check whether a contractor has a **AI Certificate profile**, without leaving the editor. Your own agent analyses how you work with AI on this machine with a monthly rubric; the server computes the score with fixed, deterministic weights, with no questionnaire and no AI in the scoring.
 
 ## Install
 
@@ -28,4 +28,4 @@ The plugin files are under the MIT license (see `LICENSE`); the GenGenAI.org ser
 
 *Évaluation privée par preuves, non officielle.*
 
-Lisez votre **score vérifié GenGenAI.org** et vérifiez le **profil vérifié** d'un prestataire depuis Cursor. Installation : depuis le Cursor Marketplace, puis Cursor Settings > Tools & MCP > **Needs login** à côté de `gengen` (connexion GitHub ou Google). Compétences : `/gengen-evaluate` (lance votre évaluation, gratuite, une par mois civil ; seul un rapport anonymisé quitte la machine), `/gengen-score` (votre score) et `/gengen-verify <nom>` (recherche dans l'annuaire public). Le paiement se fait uniquement sur https://gengenai.org/fr/.
+Lisez votre **score vérifié GenGenAI.org** et vérifiez le **profil AI Certificate** d'un prestataire depuis Cursor. Installation : depuis le Cursor Marketplace, puis Cursor Settings > Tools & MCP > **Needs login** à côté de `gengen` (connexion GitHub ou Google). Compétences : `/gengen-evaluate` (lance votre évaluation, gratuite, une par mois civil ; seul un rapport anonymisé quitte la machine), `/gengen-score` (votre score) et `/gengen-verify <nom>` (recherche dans l'annuaire public). Le paiement se fait uniquement sur https://gengenai.org/fr/.

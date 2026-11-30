@@ -118,7 +118,7 @@ export const STRINGS = {
         title: "Envoyer les preuves collectées par votre agent",
         text: "Votre agent de code envoie une analyse anonymisée de votre façon de travailler avec l’IA (niveaux, scores de grille, compteurs) — jamais votre code, vos journaux ni vos données personnelles.",
       },
-      "profile:publish": { title: "Publier votre profil vérifié", text: "Publier votre profil vérifié GenGenAI.org, uniquement quand vous le confirmez." },
+      "profile:publish": { title: "Publier votre profil AI Certificate", text: "Rendre votre profil publié visible, uniquement quand vous le confirmez." },
     },
     errors: {
       session_invalid: { title: "Session expirée", text: "Votre session GenGenAI.org a expiré. Reconnectez-vous pour continuer." },
@@ -226,7 +226,7 @@ export const STRINGS = {
         title: "Submit evidence collected by your agent",
         text: "Your coding agent sends an anonymised analysis of how you work with AI (levels, rubric scores, counts) — never your code, logs or personal data.",
       },
-      "profile:publish": { title: "Publish your verified profile", text: "Publish your GenGenAI.org verified profile, only when you confirm it." },
+      "profile:publish": { title: "Publish your AI Certificate profile", text: "Make your published profile visible, only when you confirm it." },
     },
     errors: {
       session_invalid: { title: "Session expired", text: "Your GenGenAI.org session has expired. Sign in again to continue." },

@@ -10,7 +10,7 @@
     {
       "name": "gengen",
       "source": "plugins/gengen-cursor",
-      "description": "Your agent analyses how you work with AI and gets your verified score; check a contractor's verified profile. Private evidence-based evaluation, not an official certification.",
+      "description": "Your agent analyses how you work with AI and gets your verified score; check a contractor's AI Certificate profile. Private evidence-based evaluation, not an official certification.",
       "category": "productivity",
       "homepage": "https://gengenai.org/connector/"
     }

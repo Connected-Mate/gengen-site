@@ -2,7 +2,7 @@
 
 *Private evidence-based evaluation, not an official certification.*
 
-Run your GenGenAI.org evaluation from Claude Code, read your **verified GenGenAI.org score** and check whether a contractor has a **verified profile**, without leaving Claude Code. Your own agent analyses how you work with AI on this machine with a monthly rubric; the server computes the score with fixed, deterministic weights, with no questionnaire and no AI in the scoring.
+Run your GenGenAI.org evaluation from Claude Code, read your **verified GenGenAI.org score** and check whether a contractor has a **AI Certificate profile**, without leaving Claude Code. Your own agent analyses how you work with AI on this machine with a monthly rubric; the server computes the score with fixed, deterministic weights, with no questionnaire and no AI in the scoring.
 
 ## Install
 
@@ -45,4 +45,4 @@ The plugin files are under the MIT license (see `LICENSE`); the GenGenAI.org ser
 
 *Évaluation privée par preuves, non officielle.*
 
-Lisez votre **score vérifié GenGenAI.org** et vérifiez le **profil vérifié** d'un prestataire depuis Claude Code. Installation : `claude plugin install gengen --marketplace Connected-Mate/gengen-site` dans un terminal (ou les commandes `/plugin` ci-dessus), puis `/mcp` > `plugin:gengen:gengen` > Authenticate (connexion GitHub ou Google). Commandes : `/gengen:evaluate` (lance votre évaluation, gratuite, une par mois civil ; Claude analyse en local et en lecture seule vos journaux de session d'IA et n'envoie qu'un rapport anonymisé après votre accord), `/gengen:score` (votre score, `/gengen:score fr` pour une réponse en français) et `/gengen:verify <nom>` (recherche dans l'annuaire public). Le paiement se fait uniquement sur https://gengenai.org/fr/.
+Lisez votre **score vérifié GenGenAI.org** et vérifiez le **profil AI Certificate** d'un prestataire depuis Claude Code. Installation : `claude plugin install gengen --marketplace Connected-Mate/gengen-site` dans un terminal (ou les commandes `/plugin` ci-dessus), puis `/mcp` > `plugin:gengen:gengen` > Authenticate (connexion GitHub ou Google). Commandes : `/gengen:evaluate` (lance votre évaluation, gratuite, une par mois civil ; Claude analyse en local et en lecture seule vos journaux de session d'IA et n'envoie qu'un rapport anonymisé après votre accord), `/gengen:score` (votre score, `/gengen:score fr` pour une réponse en français) et `/gengen:verify <nom>` (recherche dans l'annuaire public). Le paiement se fait uniquement sur https://gengenai.org/fr/.

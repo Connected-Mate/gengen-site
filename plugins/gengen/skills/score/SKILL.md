@@ -18,7 +18,7 @@ Show the user's own GenGenAI.org result.
    - the disclaimer returned with the result ("Private evidence-based evaluation, not an official certification."),
    - `tamperFlagged`: if true, say the profile carries the public label "Tampering attempt detected" with the `tamperReasonCodes`, and `publishBlockedUntil` when present,
    - `evaluationsCount` and `nextEvaluationAllowedAt`: one evaluation per calendar month, the next one is possible from that date,
-   - `published` and `publicUrl` when the verified profile is published,
+   - `published` and `publicUrl` when the AI Certificate profile is published,
    - `message` and `siteUrl`: the next step, shown as a plain link.
 
 Language: use `$ARGUMENTS` if it is `fr` or `en`; otherwise answer in the language the user writes in (English by default). Never mention a price. Never say "certified"; the word appears only in the product name and its disclaimer.
