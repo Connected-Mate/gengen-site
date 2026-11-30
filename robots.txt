@@ -1,0 +1,20 @@
+User-agent: *
+Allow: /
+Disallow: /access/
+Disallow: /account/
+Disallow: /auth/
+Disallow: /fr/acces/
+Disallow: /fr/compte/
+Disallow: /fr/connexion/
+Disallow: /fr/invitation/
+Disallow: /fr/paiement/retour/
+Disallow: /fr/paiement/simulation/
+Disallow: /fr/resultats/
+Disallow: /invite/
+Disallow: /oauth/
+Disallow: /payment/return/
+Disallow: /payment/simulation/
+Disallow: /results/
+Disallow: /sign-in/
+
+Sitemap: https://gengenai.org/sitemap.xml

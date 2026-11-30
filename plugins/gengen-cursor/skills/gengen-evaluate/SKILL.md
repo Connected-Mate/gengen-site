@@ -18,6 +18,6 @@ Run the user's AI Certificate by GenGenAI evaluation. Private evidence-based eva
    - `rejected`: fix only the listed fields (never add claims you did not observe) and resubmit in the same run.
    - `scored` or `tampering_detected`: show the result as returned.
 7. Call `gengen_get_my_score` and present it like `/gengen-score` (score, per-tool levels, disclaimer).
-8. Ask whether to publish the verified profile. Call `gengen_publish_profile` with `confirm: true` only on an explicit yes. On `payment_required`, give the returned link as is: the next step happens on the website.
+8. Ask whether to publish the verified profile. Call `gengen_publish_profile` with `confirm: true` only on an explicit yes. On `activation_required` or `payment_required`, give the returned link as is: the next step happens on the website.
 
 Language: if the user typed `fr` or `en` after the command, use it; otherwise the user's language (English by default). Never mention a price. Never say "certified"; the only allowed use of the word is the product name and its disclaimer.

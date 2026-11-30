@@ -2,7 +2,10 @@
   "mcpServers": {
     "gengen": {
       "type": "http",
-      "url": "https://beiwzzofghpfcvvreapi.supabase.co/functions/v1/mcp"
+      "url": "https://beiwzzofghpfcvvreapi.supabase.co/functions/v1/mcp",
+      "oauth": {
+        "authServerMetadataUrl": "https://beiwzzofghpfcvvreapi.supabase.co/functions/v1/mcp-auth/.well-known/oauth-authorization-server"
+      }
     }
   }
 }

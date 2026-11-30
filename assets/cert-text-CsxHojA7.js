@@ -1,1 +1,0 @@
-import{r as e}from"./cert-name-i7hJ2EQL.js";function t(t){return e(t.locale)}export{t};

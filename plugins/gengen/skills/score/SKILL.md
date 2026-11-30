@@ -8,7 +8,7 @@ disable-model-invocation: true
 Show the user's own GenGenAI.org result.
 
 1. Call the `gengen_get_my_score` tool of the `gengen` MCP server (no arguments).
-2. If it fails because sign-in is required, say: run `/mcp`, pick `gengen`, choose **Authenticate**, sign in with GitHub or Google, approve, then run `/gengen:score` again. Stop there.
+2. If it fails because sign-in is required, say: run `/mcp`, pick `gengen` (listed as `plugin:gengen:gengen` under Plugin MCPs), choose **Authenticate**, sign in with GitHub or Google, approve, then run `/gengen:score` again. Stop there.
 3. If the server cannot be reached, say it in one sentence and point to https://gengenai.org/connector/. Do not guess a score.
 4. If `hasScore` is false, say there is no evaluation yet and that `/gengen:evaluate` runs one (free). Stop there.
 5. Otherwise present, briefly and in this order, exactly as returned (never recomputed or rounded differently):

@@ -25,7 +25,7 @@ On older versions, add the marketplace first:
 /plugin install gengen@gengen
 ```
 
-Then run `/mcp`, select **gengen**, choose **Authenticate**, sign in with GitHub or Google and approve. The server may ask you to sign in once before the first lookup.
+Then run `/mcp`, select **plugin:gengen:gengen** (under Plugin MCPs), choose **Authenticate**, sign in with GitHub or Google and approve. The server may ask you to sign in once before the first lookup.
 
 ## Use
 
@@ -45,4 +45,4 @@ The plugin files are under the MIT license (see `LICENSE`); the GenGenAI.org ser
 
 *Évaluation privée par preuves, non officielle.*
 
-Lisez votre **score vérifié GenGenAI.org** et vérifiez le **profil vérifié** d'un prestataire depuis Claude Code. Installation : `claude plugin install gengen --marketplace Connected-Mate/gengen-site` dans un terminal (ou les commandes `/plugin` ci-dessus), puis `/mcp` > gengen > Authenticate (connexion GitHub ou Google). Commandes : `/gengen:evaluate` (lance votre évaluation, gratuite, une par mois civil ; Claude analyse en local et en lecture seule vos journaux de session d'IA et n'envoie qu'un rapport anonymisé après votre accord), `/gengen:score` (votre score, `/gengen:score fr` pour une réponse en français) et `/gengen:verify <nom>` (recherche dans l'annuaire public). Le paiement se fait uniquement sur https://gengenai.org/fr/.
+Lisez votre **score vérifié GenGenAI.org** et vérifiez le **profil vérifié** d'un prestataire depuis Claude Code. Installation : `claude plugin install gengen --marketplace Connected-Mate/gengen-site` dans un terminal (ou les commandes `/plugin` ci-dessus), puis `/mcp` > `plugin:gengen:gengen` > Authenticate (connexion GitHub ou Google). Commandes : `/gengen:evaluate` (lance votre évaluation, gratuite, une par mois civil ; Claude analyse en local et en lecture seule vos journaux de session d'IA et n'envoie qu'un rapport anonymisé après votre accord), `/gengen:score` (votre score, `/gengen:score fr` pour une réponse en français) et `/gengen:verify <nom>` (recherche dans l'annuaire public). Le paiement se fait uniquement sur https://gengenai.org/fr/.

@@ -1,0 +1,1 @@
+var e=[{id:`prompting_quality`,code:`P`,weight:.22},{id:`iteration_verification`,code:`V`,weight:.2},{id:`workflow_logic`,code:`W`,weight:.18},{id:`tooling_mastery`,code:`T`,weight:.16},{id:`engineering_hygiene`,code:`H`,weight:.12},{id:`breadth_progression`,code:`B`,weight:.12}];export{e as t};
