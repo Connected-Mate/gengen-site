@@ -33,4 +33,4 @@ GenGen.dev mesure l'usage réel de l'IA par des preuves vérifiables, sans quest
 
 ---
 
-Published from source commit `c2bf38b`.
+Published from source commit `6c1de07`.
