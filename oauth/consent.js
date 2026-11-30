@@ -64,6 +64,7 @@ export const STRINGS = {
     asks: "demande l'accès à votre compte GenGenAI.org",
     recognized: "Application reconnue : {label}",
     returnsTo: "Après votre choix, vous reviendrez vers {host}.",
+    localApp: "Application locale sur cet ordinateur",
     unverifiedTitle: "Application non vérifiée",
     unverifiedText:
       "GenGenAI.org ne peut pas confirmer qui publie cette application. Votre choix sera envoyé à {host}. N'autorisez que si vous venez de lancer cette connexion vous-même.",
@@ -171,6 +172,7 @@ export const STRINGS = {
     asks: "is asking to access your GenGenAI.org account",
     recognized: "Recognised app: {label}",
     returnsTo: "After you choose, you will return to {host}.",
+    localApp: "Local app on this computer",
     unverifiedTitle: "Unverified app",
     unverifiedText:
       "GenGenAI.org cannot confirm who publishes this app. Your choice will be sent to {host}. Only allow it if you just started this connection yourself.",
@@ -291,6 +293,17 @@ export function displayName(raw, fallback = "?") {
     .trim();
   if (!s) return fallback;
   return s.length > MAX_NAME ? `${s.slice(0, MAX_NAME - 1)}…` : s;
+}
+
+/**
+ * Client name for display: drops a Claude Code plugin suffix such as "(plugin:gengen:gengen)" or
+ * "plugin:gengen:gengen", then applies displayName (control chars, length cap).
+ */
+export function clientDisplayName(raw, fallback = "?") {
+  const cleaned = String(raw ?? "")
+    .replace(/\(\s*plugin:[^()]*\)/gi, " ")
+    .replace(/(^|\s)plugin:[^\s()]+/gi, " ");
+  return displayName(cleaned, fallback);
 }
 
 /** @param {unknown} v @returns {v is KnownClient} */
@@ -1124,25 +1137,39 @@ export class ConsentApp {
   /** @param {any} d ConsentDetails @param {boolean} demo */
   renderConsent(d, demo) {
     const { h, s } = this;
-    const name = displayName(d.client?.name, KNOWN_LABELS[isKnown(d.client?.known) ? d.client.known : "other"] || "?");
     const known = isKnown(d.client?.known) ? d.client.known : "other";
     const label = KNOWN_LABELS[known];
+    // Heading: server displayName (e.g. "Codex (OpenAI)") when given, else the registered client name.
+    const name = clientDisplayName(d.client?.displayName, "") || clientDisplayName(d.client?.name, label || "?");
     const host = displayName(d.client?.redirectHost, "?");
-    const verified = d.client?.verified === true;
+    /** @type {"verified"|"local_app"|"unverified"} */
+    const trustLevel = ["verified", "local_app", "unverified"].includes(d.client?.trust)
+      ? d.client.trust
+      : d.client?.verified === true
+        ? "verified"
+        : "unverified";
     const account = this.personAccount(d.person) || "—";
     const providerLabel = PROVIDER_INFO[this.personProvider(d.person)].label;
     if (!this.provider) this.provider = this.personProvider(d.person);
 
     const meta = h("div", null);
-    meta.append(h("h1", { class: "oa-title", id: "oa-title", "data-gg-focus": true }, h("span", { class: "oa-client-name", title: name, text: name }), h("span", { class: "visually-hidden", text: ` ${s.asks}` })));
-    meta.append(h("p", { class: "oa-text", text: s.asks.charAt(0).toUpperCase() + s.asks.slice(1), "aria-hidden": "true" }));
-    if (verified && label) {
+    meta.append(h("h1", { class: "oa-title", id: "oa-title", "data-gg-focus": true }, h("span", { class: "oa-client-name", title: name, text: name })));
+    // Reads as the continuation of the heading ("Codex (OpenAI) is asking…"): lower case, said once.
+    meta.append(h("p", { class: "oa-text", "data-gg-asks": true, text: s.asks }));
+    if (trustLevel === "verified" && label) {
       meta.append(h("span", { class: "oa-badge oa-badge--ok" }, svgIcon(this.doc, ICONS.check), fill(s.recognized, { label })));
     }
 
     let trust;
-    if (verified) {
+    if (trustLevel === "verified") {
       trust = h("p", { class: "oa-small", text: fill(s.returnsTo, { host }) });
+    } else if (trustLevel === "local_app") {
+      trust = h(
+        "div",
+        { class: "oa-notice", "data-gg-local-app": true },
+        h("strong", { text: s.localApp }),
+        h("span", { text: fill(s.returnsTo, { host }) }),
+      );
     } else {
       trust = h(
         "div",
@@ -1367,7 +1394,7 @@ export class ConsentApp {
   grantItem(g, demo, list, updateCount) {
     const { h, s } = this;
     const known = isKnown(g?.known) ? g.known : "other";
-    const name = displayName(g?.clientName, KNOWN_LABELS[known] || "?");
+    const name = clientDisplayName(g?.clientName, KNOWN_LABELS[known] || "?");
     const scopes = (Array.isArray(g?.scopes) ? g.scopes : []).map((sc) => this.scopeText(sc).title).join(" · ");
     const used = g?.lastUsedAt ? fill(s.lastUsed, { date: this.fmtDate(g.lastUsedAt) }) : s.neverUsed;
     const btn = /** @type {HTMLButtonElement} */ (h("button", { class: "btn btn--secondary btn--sm", type: "button", text: s.revoke, "aria-label": fill(s.revokeAria, { name }), "data-gg-revoke": String(g?.grantId ?? ""), disabled: demo }));
